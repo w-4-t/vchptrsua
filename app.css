@@ -337,3 +337,176 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
  display:flex;align-items:center;justify-content:center;
 }
 .scene-body .defeat-result .node-icon {width:100%;max-width:68px}
+
+/* Campaign introduction: the original illustrated two-column booklet.
+   Keep its light paper local to this reader; all other scenes use dark paper. */
+.campaign-introduction .reader-shell{
+ --paper:#f8f5f1;--ink:#231f20;--book-muted:#45403c;--book-gold:#986321;--book-gold-line:#bb8740;
+ --book-dark:#231f20;--book-command-ink:#faf7f2;
+ color:var(--ink);background-color:var(--paper);background-size:100% 100%;background-position:center top;background-repeat:no-repeat;
+}
+.campaign-introduction .reader-shell>.scene-body:not(.campaign-intro-end){
+ --reading-width:790px;width:100%;padding:60px 24px 68px;font-size:23px;line-height:1.23;
+}
+.campaign-introduction .scene-body>.node-content{width:100%}
+.campaign-introduction .node-title-container{margin:0 0 32px;text-align:center}
+.campaign-introduction .node-title-container .node-pagetitle{
+ font-size:clamp(30px,3.8vw,46px);font-weight:700;line-height:1.16;letter-spacing:.014em;
+ margin:12px 0 8px;padding:0;color:var(--ink);
+}
+.campaign-introduction .node-pagetitle::before,.campaign-introduction .node-pagetitle::after{content:none}
+.campaign-introduction .node-title-container>.image{width:min(300px,80%);margin:0 auto;max-width:none}
+.campaign-introduction .node-title-container>.image img{display:block;width:100%;height:auto;max-height:none}
+.campaign-introduction .node-title-container .node-subtitle{font-size:23px;line-height:1.25;margin:12px 0 0;font-weight:500}
+.campaign-introduction .node-interlude-sub-section-left-right-columns>.node-content{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:50px;align-items:start;
+}
+.campaign-introduction .node-interlude-text-black{margin:0;line-height:inherit}
+.campaign-introduction .node-interlude-text-black .font-serif{font-size:inherit;line-height:inherit;letter-spacing:0;color:var(--ink);margin:0}
+.campaign-introduction .node-interlude-text-black .font-serif p{white-space:pre-line;text-align:justify;text-align-last:start;hyphens:auto;overflow-wrap:break-word;word-break:normal}
+.campaign-introduction .node-interlude-text-black .font-serif p+p{margin-top:0}
+/* Fixed figure sizes in the source template exceed their column width.
+   Anchor them toward the outside margin, never over the opposite text column. */
+.campaign-introduction .cta[class*="node-interlude-image-"]{margin:30px 0 0;overflow:visible}
+.campaign-introduction .cta[class*="node-interlude-image-"]>.node-container{display:flex;align-items:flex-start}
+.campaign-introduction .node-left .cta[class*="node-interlude-image-"]>.node-container{justify-content:flex-end}
+.campaign-introduction .node-right .cta[class*="node-interlude-image-"]>.node-container{justify-content:flex-start}
+.campaign-introduction .cta[class*="node-interlude-image-"] .image{
+ flex:none;width:min(155%,calc(100% + clamp(0px,(100vw - 860px)*.5,180px)));max-width:none;margin:0;
+}
+.campaign-introduction .cta[class*="node-interlude-image-"] img{display:block;width:100%;height:auto;max-width:none;max-height:none;opacity:1;filter:none;object-fit:contain}
+.campaign-introduction .node-interlude-you-can-now-purchase-items-from-alex-s-inventory{
+ background:var(--book-dark);color:var(--book-command-ink);padding:10px 12px;margin:25px 0 0;
+}
+.campaign-introduction .node-interlude-you-can-now-purchase-items-from-alex-s-inventory .font-display{
+ color:inherit;font-size:23px;line-height:1.15;margin:0;text-align:left;
+}
+.campaign-introduction .scene-body .reader-bottom{justify-content:center;margin:48px 0 0}
+.campaign-introduction .scene-body .reader-bottom:empty{display:none}
+.campaign-introduction .campaign-swipe{border:0;border-radius:0;background:none;padding:8px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.campaign-introduction .campaign-swipe img{display:block;width:42px;height:auto;max-width:100%;opacity:1;filter:none}
+.campaign-introduction .campaign-swipe:hover{background:#211c160b}
+.campaign-introduction .reader-shell.has-campaign-end{display:flex;flex-direction:column}
+.campaign-introduction .reader-shell.has-campaign-end>.scene-body:not(.campaign-intro-end){flex:1 0 auto}
+.campaign-introduction .reader-shell>.campaign-intro-end{
+ --ink:#f4f4f4;--book-gold:#e5c18a;--book-gold-line:#aa8551;
+ width:100%;max-width:none;min-height:310px;flex:none;margin:0;padding:54px 24px 64px;
+ background-color:#10151b;background-size:cover;background-position:center;background-repeat:no-repeat;
+ text-align:center;color:var(--ink);display:flex;align-items:center;justify-content:center;flex-direction:column;
+}
+.campaign-introduction .campaign-intro-end>.node-modules-end-container{width:100%;max-width:740px}
+.campaign-introduction .campaign-intro-end .node-end-of-interlude .font-display{font-size:clamp(26px,3.1vw,39px);line-height:1.2;color:var(--book-gold);margin:0}
+.campaign-introduction .campaign-intro-end .node-end-of-interlude::after{
+ content:"";display:block;width:min(340px,80%);height:24px;margin:17px auto 27px;
+ background:url("upload/images/64ed011e17b7622c4d323360/Storybook/Graphic_Assets/Line_Ank_Storybook_Conclusion.webp") center/contain no-repeat;
+}
+.campaign-introduction .campaign-intro-end .node-storybook-you-may-now-play .font-display{font-size:24px;line-height:1.22;color:var(--ink);margin:0}
+.campaign-introduction .campaign-next-chapter{cursor:pointer;padding:10px 0}
+.campaign-introduction .campaign-next-chapter:hover .font-display{text-decoration:underline;text-decoration-color:var(--book-gold);text-underline-offset:4px}
+.campaign-introduction .campaign-next-chapter:focus-visible{outline:2px solid var(--book-gold);outline-offset:5px}
+@media(max-width:900px){
+ .campaign-introduction .reader-shell>.scene-body:not(.campaign-intro-end){padding:42px 28px 50px;font-size:21px;line-height:1.27}
+ .campaign-introduction .node-interlude-sub-section-left-right-columns>.node-content{gap:32px}
+}
+@media(max-width:700px){
+ .campaign-introduction .reader-shell>.scene-body:not(.campaign-intro-end){padding:26px 20px 38px;font-size:19px;line-height:1.33}
+ .campaign-introduction .node-interlude-sub-section-left-right-columns>.node-content{grid-template-columns:minmax(0,1fr);gap:20px}
+ .campaign-introduction .node-interlude-text-black .font-serif p{text-align:start}
+ .campaign-introduction .node-title-container{margin-bottom:24px}
+ .campaign-introduction .node-title-container .node-subtitle{font-size:20px}
+ .campaign-introduction .cta[class*="node-interlude-image-"]>.node-container{justify-content:center!important}
+ .campaign-introduction .cta[class*="node-interlude-image-"] .image{width:min(100%,380px);margin:0 auto}
+ .campaign-introduction .node-interlude-you-can-now-purchase-items-from-alex-s-inventory .font-display{font-size:19px}
+ .campaign-introduction .reader-shell>.campaign-intro-end{padding:35px 20px 42px;min-height:220px}
+ .campaign-introduction .campaign-intro-end .node-storybook-you-may-now-play .font-display{font-size:20px}
+}
+
+/* Shared source presentation: page canvases, template roles and command surfaces. */
+.reader-shell.has-source-background{position:relative;background-size:cover;background-repeat:no-repeat;background-position:center top;background-color:#131416}
+.source-artwork:not(.campaign-introduction) .reader-shell{isolation:isolate}
+.source-artwork:not(.campaign-introduction) .reader-shell>.scene-body{position:relative;z-index:0}
+.campaign-introduction .reader-shell.has-source-background{background-size:100% 100%;background-color:var(--paper)}
+/* Dividers and covers have a full-page illustration, not an inline portrait. */
+:is(.source-layout-cover,.source-layout-back,.source-layout-section,.source-layout-dialogue-divider) .reader-shell{display:flex;align-items:center;justify-content:center}
+:is(.source-layout-cover,.source-layout-back,.source-layout-section,.source-layout-dialogue-divider) .scene-body{width:100%;max-width:760px;text-align:center;margin:0 auto;padding:36px 24px;--reading-width:760px}
+:is(.source-layout-cover,.source-layout-section,.source-layout-dialogue-divider) .scene-body .text-block.node-title{font-family:var(--display);font-weight:700;font-size:clamp(30px,4vw,var(--source-title-size,48px));line-height:1.14;text-align:center;letter-spacing:.018em;text-shadow:0 1px 5px #000b;position:relative;margin:0 auto 20px;padding:18px 0;white-space:pre-line}
+:is(.source-layout-cover,.source-layout-section,.source-layout-dialogue-divider) .scene-body .text-block.node-title::before,
+:is(.source-layout-cover,.source-layout-section,.source-layout-dialogue-divider) .scene-body .text-block.node-title::after{content:"";position:absolute;left:50%;transform:translateX(-50%);width:min(125px,55%);height:1px;background:var(--book-gold-line)}
+:is(.source-layout-cover,.source-layout-section,.source-layout-dialogue-divider) .scene-body .text-block.node-title::before{top:0}
+:is(.source-layout-cover,.source-layout-section,.source-layout-dialogue-divider) .scene-body .text-block.node-title::after{bottom:0}
+:is(.source-layout-cover,.source-layout-section,.source-layout-dialogue-divider,.source-layout-back) .reader-bottom{justify-content:center}
+.source-layout-back .node-ankh:not(:has(.back-ankh))::before{content:"";display:block;width:52px;height:100px;margin:0 auto 24px;background:var(--book-gold);mask:url("upload/images/64ed011e17b7622c4d323360/Booklets/icons/Ank_Line_Gold.webp") center/contain no-repeat}
+.source-layout-back .back-ankh{display:block;width:53px;height:auto;margin:0 auto 24px}
+/* Investigation and deduction first pages share the same original composition. */
+.source-layout-investigation-front .reader-shell>.scene-body{--reading-width:760px;width:100%;padding:26px 24px 52px}
+.source-layout-investigation-front .node-content>.node-title{text-align:center;margin:0 0 48px}
+.source-layout-investigation-front .node-title-container{margin:0 auto 42px;position:relative;padding:13px 0 15px}
+.source-layout-investigation-front .node-title-container>.node-line-top{position:absolute;width:125px;height:1px;background:var(--book-gold-line);top:0;left:50%;transform:translateX(-50%)}
+.source-layout-investigation-front .node-line-top>.image{position:absolute;left:50%;top:0;transform:translate(-50%,-75%);width:11px;max-width:11px;margin:0;line-height:0}
+.source-layout-investigation-front .node-line-top img{width:11px;height:auto;max-height:11px;display:block}
+.source-layout-investigation-front .node-title-container::after{content:"";position:absolute;bottom:0;left:50%;width:125px;height:7px;transform:translateX(-50%);background:linear-gradient(var(--book-gold-line),var(--book-gold-line)) top/100% 1px no-repeat,url("upload/images/64ed011e17b7622c4d323360/Booklets/icons/Tip_Line_Gold.webp") center top/11px 7px no-repeat}
+.source-layout-investigation-front .node-title-container .text-block.node-title{font-family:var(--display);font-size:clamp(27px,3.1vw,var(--source-title-size,32px));font-weight:700;line-height:1.15;letter-spacing:.018em;text-align:center;margin:0;padding:0;color:var(--ink)}
+.source-layout-investigation-front .node-investigation-icon-container{width:54px;height:54px;position:relative;margin:0 auto;display:grid;place-items:center}
+.source-layout-investigation-front .node-investigation-icon-container>.image{position:absolute;inset:0;width:100%;height:100%;max-width:none;margin:0;display:grid;place-items:center;pointer-events:none}
+.source-layout-investigation-front .node-investigation-icon-container>.image img{width:100%;height:100%;max-width:none;max-height:none;object-fit:contain}
+.source-layout-investigation-front .node-investigation-icon-container>.text-block{position:relative;display:grid;place-items:center;margin:0;width:100%;height:100%;line-height:1}
+.source-layout-investigation-front .node-investigation-icon-container>.text-block>p{display:grid;place-items:center;line-height:1}
+.source-layout-investigation-front .node-modules-container>.cta{margin:0 0 7px}
+.source-layout-investigation-front .node-modules-container>.separator{margin:7px 0}
+/* Source fill, independently of the semantic role (e.g. a black-box condition). */
+.scene-body .cta[data-source-surface="black"]{background:var(--book-dark);color:var(--book-command-ink);border:0;padding:4px 5px}
+.scene-body .cta[data-source-surface="sand"]{background:var(--book-sand);color:var(--ink);border:1px solid #53565b;padding:5px}
+.scene-body .cta[data-source-surface="gold"]{background:var(--book-reward-bg);color:var(--book-reward-ink)}
+.scene-body .cta[data-source-surface="red"]{background:var(--book-red);color:var(--book-danger-ink)}
+.scene-body .cta[data-source-surface="black"]>.node-container>.text-block:not(.linkblock),.scene-body .cta[data-source-surface="black"]>.node-container>.text-block .tone-muted{color:inherit}
+.scene-body .cta[data-source-surface="none"][data-source-border="dashed"]{background:var(--book-note-bg);color:var(--book-muted);border:1px dashed #777a7e;padding:5px}
+/* The authored pale check panels on a dark illustrated first page are intentional. */
+.source-layout-investigation-front .scene-body .cta[data-source-surface="sand"]{--ink:#211d1e;--book-gold:#805419;--book-gold-line:#ab885c;--book-muted:#494643;--book-sand:#f1eae0;background:var(--book-sand);color:var(--ink);border-color:#d0c8bc}
+.source-layout-investigation-front .scene-body .cta[data-source-surface="sand"] .linkblock:hover{color:#50300d}
+.source-layout-investigation-front .scene-body .cta[data-source-surface="sand"] .invert-icon img{filter:none}
+.source-layout-investigation-front .scene-body .cta.rule{background:#10111370;color:var(--ink);border-color:#a7a7a7}
+.campaign-introduction .scene-body .node-interlude-you-can-now-purchase-items-from-alex-s-inventory[data-source-surface="black"]{padding:10px 12px;margin:25px 0 0}
+.scene-body .node-storybook-intro-chapter-solo[data-source-surface="red"]{background:transparent;padding:0}
+.scene-body .cta.defeat-result[data-source-surface="black"]{background:#211d1e;padding:6px 9px}
+/* Symbol codes never render as ordinary digits on a separate line. */
+.scene-body .game-symbol{vertical-align:middle;position:relative;display:inline-flex;justify-content:center;align-items:center;flex:none}
+.scene-body .game-symbol.investigation-glyph,.scene-body .game-symbol.source-glyph{width:2.15em;height:2.15em;min-width:0;min-height:0;border:0;padding:0;color:inherit}
+.scene-body .game-symbol.source-glyph{background:currentColor;mask:var(--glyph-image) center/contain no-repeat}
+.scene-body .investigation-glyph .microscope-mark{display:block;width:70%;height:75%;background:currentColor;mask:url("assets/microscope-fallback.svg") center/contain no-repeat}
+.scene-body .investigation-glyph:has(.investigation-number) .microscope-mark{width:58%;transform:translateX(-16%)}
+.scene-body .investigation-number{position:absolute;right:2%;bottom:7%;color:inherit;font:600 .7em/1 var(--display)}
+.scene-body .node-investigation-icon-container .game-symbol{font-size:30px;width:34px;height:34px;color:var(--ink);border:0;margin:0;padding:0}
+.scene-body .group.header .node-icon .game-symbol{font-size:24px;width:40px;height:40px;margin:0;color:var(--ink);border:0}
+.scene-body .group.header .node-icon .text-block{margin:0}
+.scene-body .group.header .node-icon{flex:none;text-align:center}
+.scene-body .game-symbol.numbered-action{height:1.9em;width:2.15em;border:0;background:var(--book-gold-line);clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);color:#171719;gap:1px;font-weight:600}
+.scene-body .game-symbol.bubble-mark{border-radius:50%;border-color:currentColor;font-size:1em}
+.scene-body .game-symbol.blood-drop-mark{width:1em;height:1.35em;min-width:0;min-height:0;border:0;padding:0;background:#d14953;clip-path:polygon(50% 0,90% 60%,100% 77%,83% 94%,50% 100%,17% 94%,0 77%,10% 60%)}
+.scene-body .game-symbol.unresolved-glyph{font-size:.9em;border:1px dashed var(--book-gold-line)}
+.scene-body .game-symbol.defeat-skull{color:transparent;border:0;width:100%;aspect-ratio:1;background:#d14953;mask:url("upload/images/64ed011e17b7622c4d323360/Booklets/icons/Skull_Black.webp") center/contain no-repeat}
+.chapter-end-panel.terminal-loss{border-color:#d14953}
+.chapter-end-panel.terminal-loss::before{content:none}
+.chapter-end-panel.terminal-loss .node-endline{margin:-54px auto 16px;width:44px;line-height:0}
+.chapter-end-panel.terminal-loss .node-endline .defeat-skull{width:44px;height:44px;min-width:0;min-height:0;padding:0}
+.chapter-end-panel.terminal-loss .node-end-of-chapter,.chapter-end-panel.terminal-loss .node-start-over{color:#ed777e}
+.chapter-end-panel.terminal-loss .node-end-of-chapter::after{background:#d14953}
+@media(max-width:700px){
+ .source-layout-investigation-front .reader-shell>.scene-body{padding:24px 14px 38px}
+ .source-layout-investigation-front .node-content>.node-title{margin-bottom:32px}
+ .source-layout-investigation-front .node-title-container{margin-bottom:25px}
+ .source-layout-investigation-front .node-investigation-icon-container{width:48px;height:48px}
+ :is(.source-layout-cover,.source-layout-back,.source-layout-section,.source-layout-dialogue-divider) .scene-body{padding:28px 14px}
+}
+
+/* Source artwork for icon-font glyphs: preserve source run colours and the
+   dedicated outcome layout without depending on an external icon font. */
+.scene-body .game-symbol.source-glyph{display:inline-block;vertical-align:middle;flex:none;min-width:0;min-height:0;border:0;padding:0;mask:var(--glyph-image) center/contain no-repeat;background-color:currentColor}
+.scene-body .defeat-result .game-symbol.source-loss-glyph{display:block;width:100%;height:auto;aspect-ratio:1;margin:0 auto;color:#d14953}
+.chapter-end-panel.terminal-loss .node-endline .game-symbol.source-loss-glyph{width:44px;height:44px;color:#d14953}
+.scene-body .node-action-token .game-symbol.source-action-glyph{width:2.15em;height:2.15em;color:var(--book-gold)}
+.scene-body .node-blood-drop-icon .source-glyph{width:1em;height:1.35em}
+.scene-body .game-symbol.source-glyph[data-symbol-set="discipline"]{width:1.15em;height:1.15em;vertical-align:-.15em}
+.scene-body .game-symbol.source-glyph[data-symbol-set="chapter"][data-symbol-code="q"]{width:1em;height:1em;vertical-align:-.05em}
+/* Use original ornament artwork for the terminal transition. */
+.chapter-end-panel:not(.terminal-loss)::before{content:"";width:12px;height:12px;transform:translate(-50%,-70%);background:url("upload/images/64ed011e17b7622c4d323360/Booklets/icons/Ank_Line_Gold.webp") center/contain no-repeat}
+.chapter-end-panel.terminal-loss .node-end-of-chapter::after{height:6px;background:linear-gradient(#d14953,#d14953) center top/100% 1px no-repeat,url("upload/images/64ed011e17b7622c4d323360/Booklets/icons/Tip_Line_Red.webp") center top/9px 6px no-repeat}
