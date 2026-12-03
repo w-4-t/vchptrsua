@@ -4,15 +4,20 @@
 
 /* Dark narrative booklet. Source templates determine block order and meaning. */
 :root{
- --paper:#242526;
- --gutter:#141516;
- --ink:#dedbd5;
- --book-muted:#bdbbb6;
- --book-gold:#d5af77;
- --book-gold-line:#9d7740;
- --book-dark:#1a191a;
- --book-sand:#302d29;
- --book-red:#9e242d;
+ --paper:#191a1c;
+ --gutter:#101113;
+ --ink:#f4f4f4;
+ --book-muted:#e5e5e5;
+ --book-gold:#e5c18a;
+ --book-gold-line:#aa8551;
+ --book-dark:#0e0f11;
+ --book-command-ink:#fafafa;
+ --book-note-bg:#202123;
+ --book-reward-bg:#5b3d16;
+ --book-reward-ink:#fff9ef;
+ --book-danger-ink:#fff5f5;
+ --book-sand:#242629;
+ --book-red:#841e29;
  --serif:"Crimson Pro",Cambria,Georgia,"Times New Roman",serif;
  --reading-size:18px;
  --reading-leading:1.28;
@@ -50,16 +55,17 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
 .scene-body .cta.narrative .font-serif p,.scene-body .node-flavor-text .font-serif p,.scene-body .cta.rule .font-serif p{white-space:pre-line;text-align:justify;text-align-last:start;text-justify:inter-word;hyphens:auto;overflow-wrap:break-word;word-break:normal}
 .scene-body .cta.narrative .font-serif p+p,.scene-body .node-flavor-text .font-serif p+p{margin-top:0}
 .scene-body .cta.rule,.scene-body .cta.condition,.scene-body .cta.instruction,.scene-body .cta.reward,.scene-body .cta.danger{border-radius:0;border:0;padding:4px 5px}
-.scene-body .cta.rule{background:transparent;border:1px dashed #55565a;color:var(--book-muted);font-style:italic;font-size:inherit;line-height:var(--reading-leading)}
+.scene-body .cta.rule{background:var(--book-note-bg);border:1px dashed #666970;color:var(--book-muted);font-style:italic;font-size:inherit;line-height:var(--reading-leading)}
 .scene-body .cta.rule .font-display{font-style:normal}
-.scene-body .cta.instruction{background:var(--book-dark);color:#e5ded4}
-.scene-body .cta.reward{background:#a77938;color:#fff7e9}
-.scene-body .cta.danger{background:var(--book-red);color:#fff1e6}
-.scene-body .cta.condition{background:var(--book-sand);border:1px solid #625345;color:var(--ink)}
+.scene-body .cta.instruction{background:var(--book-dark);color:var(--book-command-ink)}
+.scene-body .cta.reward{background:var(--book-reward-bg);color:var(--book-reward-ink)}
+.scene-body .cta.danger{background:var(--book-red);color:var(--book-danger-ink)}
+.scene-body .cta.condition{background:var(--book-sand);border:1px solid #53565b;color:var(--ink)}
 .scene-body .cta.condition .cta.reward,.scene-body .cta.condition .cta.danger,.scene-body .cta.condition .cta.instruction{margin:3px 0}
 .scene-body .cta.instruction .font-display,.scene-body .cta.reward .font-display,.scene-body .cta.danger .font-display{line-height:1.12}
 .scene-body .cta.instruction .tone-muted,.scene-body .cta.reward .tone-muted,.scene-body .cta.danger .tone-muted{color:inherit}
-.scene-body .cta.reward .tone-gold,.scene-body .cta.danger .tone-gold{color:#fff1d9}
+.scene-body .cta.reward .tone-gold{color:var(--book-reward-ink)}
+.scene-body .cta.danger .tone-gold,.scene-body .cta.danger .tone-red{color:var(--book-danger-ink)}
 .scene-body .node-outcomes{display:flex;flex-wrap:wrap;gap:5px 14px;align-items:center;margin-top:2px}
 .scene-body .group.success,.scene-body .group.failure{display:flex;flex-wrap:wrap;align-items:center;gap:4px;background:transparent;color:inherit;border:0;padding:0;margin:0;border-radius:0}
 .scene-body .group.success+.group.failure{border-left:1px solid #7e7060;padding-left:12px}
@@ -72,7 +78,8 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
 .scene-body .linkblock:hover,.scene-body .story-action:hover{background:none;color:#f4d39e}
 .scene-body .linkblock:after{content:none}
 .scene-body .linkblock p{margin:0}
-.scene-body .cta.reward .linkblock,.scene-body .cta.danger .linkblock{color:#fff4d8}
+.scene-body .cta.reward .linkblock{color:var(--book-reward-ink)}
+.scene-body .cta.danger .linkblock{color:var(--book-danger-ink)}
 .scene-body .separator{height:1px;background:var(--book-gold-line);margin:10px 0}
 .scene-body .group.choices{position:relative;margin:30px 0 0;padding:18px 0 0;border:0}
 .scene-body .group.choices:before{content:"";position:absolute;top:0;left:50%;width:min(1080px,100vw);transform:translateX(-50%);height:1px;background:var(--book-gold-line)}
@@ -99,7 +106,7 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
 .scene-body .node-subtitle{font-family:var(--serif);color:var(--book-gold);font-weight:400;text-align:center;font-size:18px;margin-bottom:6px}
 .scene-body .node-introduction,.reader-conclusion .node-title-container>.node-title{font-family:var(--display);font-size:28px;line-height:1.16;text-align:center;text-transform:uppercase;font-weight:800;margin:0 0 10px;padding:0}
 .scene-body .node-storybook-intro-chapter-solo{text-align:center;margin-bottom:0}
-.scene-body .node-this-chapter-is-played-solo{display:inline-block;background:var(--book-red);color:#fff6ee;padding:7px 12px;margin:0;font-size:13px;font-weight:650}
+.scene-body .node-this-chapter-is-played-solo{display:inline-block;background:var(--book-red);color:var(--book-danger-ink);padding:7px 12px;margin:0;font-size:13px;font-weight:650}
 .scene-body .node-flavor-text{margin:27px 0 32px}
 .scene-body .node-flavor-text .cta.narrative{margin-bottom:14px}
 .scene-body .node-flavor-text .text-block p+p{margin-top:0}
@@ -118,15 +125,15 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
 .scene-body .node-setup-npc-token img,.scene-body .node-setup-player-token img,.scene-body .node-setup-prey-npc-token img{width:44px;height:auto;max-height:none}
 .scene-body .node-npcname,.scene-body .node-npcnumber{text-align:center;font-size:14px;line-height:1.22;margin:0}
 .scene-body .node-npcnumber{color:var(--book-gold);font-weight:bold}
-.scene-body .node-storybook-intro-special-instruction{padding:14px 16px!important;background:#252526!important;border:0!important;font-size:16px!important;margin-top:22px!important}
+.scene-body .node-storybook-intro-special-instruction{padding:14px 16px!important;background:var(--book-note-bg)!important;border:0!important;font-size:16px!important;margin-top:22px!important}
 .scene-body .node-special-instruction:not(.group){font-family:var(--display);font-size:18px;font-weight:750;font-style:normal;color:var(--ink);margin-bottom:7px}
-.scene-body .node-storybook-outro-reward-box{background:#352c20;padding:14px 17px;margin:25px 0}
+.scene-body .node-storybook-outro-reward-box{background:var(--book-sand);padding:14px 17px;margin:25px 0}
 .scene-body .node-storybook-outro-reward-box .node-reward{color:var(--book-gold);font-size:19px;font-weight:750}
 /* The small, source-defined combat-card table and two-column interlude. */
 .scene-body .node-p-gangrel-rule-box-with-table .node-table{margin-top:12px;font-style:normal}
 .scene-body .node-table>.source-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin:2px 0}
-.scene-body .node-table>.source-row:has(> .text-block:only-child){display:block;background:#72512b;text-align:center;padding:4px}
-.scene-body .node-table>.source-row>.group{background:#302e2b;padding:7px;min-width:0}
+.scene-body .node-table>.source-row:has(> .text-block:only-child){display:block;background:var(--book-reward-bg);text-align:center;color:var(--book-reward-ink);padding:4px}
+.scene-body .node-table>.source-row>.group{background:var(--book-sand);padding:7px;min-width:0}
 .scene-body .node-table .text-block{font-size:13px;line-height:1.35;text-align:center}
 .scene-body .node-interlude-sub-section-left-right-columns>.node-content{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
 /* Illustration and setup image sizes. */
@@ -180,7 +187,6 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
  .scene-body .node-table .text-block{font-size:11px}
  .scene-body .node-interlude-sub-section-left-right-columns>.node-content{grid-template-columns:1fr}
  .scene-body .group.success+.group.failure{padding-left:7px}
- .side-arrow{display:none}
  .reader-nav-inner{gap:5px;padding-left:10px}
  .reader-nav-title small{font-size:9px}.reader-nav-title strong{font-size:14px}
  .reader-nav .nav-icon{width:36px;padding:0}
@@ -227,3 +233,17 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
  html:lang(en),html:lang(de){--reading-size:16px;--reading-leading:1.26}
  html:lang(uk){--reading-size:15.5px;--reading-leading:1.36}
 }
+
+/* Side controls only occupy the reserved desktop gutters. At narrow effective
+   viewport widths (including browser zoom), use the permanent bottom bar.
+   Keep this rule after icon-layout declarations. */
+@media (max-width:700px){
+ .reader .side-arrow{display:none}
+}
+
+/* Reader palette: preserve emphasis through weight, italics and semantic accents. */
+.scene-body .node-this-chapter-is-played-solo .tone-muted,
+.scene-body .node-this-chapter-is-played-solo .tone-gold,
+.scene-body .node-this-chapter-is-played-solo .tone-red{color:inherit}
+.scene-body .node-table>.source-row:has(> .text-block:only-child) .tone-muted,
+.scene-body .node-table>.source-row:has(> .text-block:only-child) .tone-gold{color:var(--book-reward-ink)}
