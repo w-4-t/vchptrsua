@@ -15,7 +15,7 @@ const dname=d=>d.labels[state.lang]||d.name;
 const progress=id=>state.progress[id]||(state.progress[id]={page:null,history:[],visited:[],complete:false});
 async function json(url){const r=await fetch(url);if(!r.ok)throw Error(`${r.status} ${url}`);return r.json();}
 async function getDeck(id,lang=state.lang){const key=lang+'/'+id;if(!cache.has(key))cache.set(key,await json('data/'+key+'.json'));return cache.get(key);}
-function chrome(){document.documentElement.lang=state.lang;document.documentElement.dataset.view=view;$('language').value=state.lang;$('rules').textContent=t('rules');$('foot').className='foot';$('foot').replaceChildren(el('div','',t('legal')),el('div','',`${t('version')} ${catalog?.version||'0.1.6'} · ${t('save')}`));const a=el('a','','Official CHAPTERS');a.href='https://app.vampirethemasqueradechapters.com/';a.target='_blank';a.rel='noopener noreferrer';$('foot').append(a);}
+function chrome(){document.documentElement.lang=state.lang;document.documentElement.dataset.view=view;$('language').value=state.lang;$('rules').textContent=t('rules');$('foot').className='foot';$('foot').replaceChildren(el('div','',t('legal')),el('div','',`${t('version')} ${catalog?.version||'0.1.7'} · ${t('save')}`));const a=el('a','','Official CHAPTERS');a.href='https://app.vampirethemasqueradechapters.com/';a.target='_blank';a.rel='noopener noreferrer';$('foot').append(a);}
 function setMain(node){$('main').replaceChildren(node);window.scrollTo(0,0);}
 function error(err){view='error';chrome();const n=el('div','error',t('bad')+' '+String(err.message||err));if(catalog)n.append(btn(t('home'),home,'quiet'));setMain(n);}
 function openDialog(title,body){const d=$('dialog');if(d.open)d.close();const head=el('div','dialog-title');head.append(el('h2','',title),btn(t('close'),()=>d.close(),'quiet'));d.replaceChildren(head,body);d.showModal();}
@@ -50,7 +50,7 @@ function renderText(b){
    else if(k==='blood-drop-icon')display='♦';
    else if(k==='fail-icon'||k==='icon'&&v==='l')display='☠';
    // Unknown glyphs retain the original code; no inferred game effect.
-   const symbol=el('span','game-symbol',display);symbol.title=run.symbolSet==='discipline'?'Discipline icon':run.symbolSet==='clan'?'Clan icon':k==='action-token'?'Action token '+display:v===display&&!/^\d+$/.test(v)?'Source symbol: '+v:display;symbol.setAttribute('aria-label',symbol.title);child=symbol;
+   const skullIcon=run.symbolSet==='chapter'&&v==='l'&&(k==='icon'||k==='fail-icon');const symbol=el('span',skullIcon?'game-symbol defeat-skull':'game-symbol',skullIcon?'':display);symbol.title=run.symbolSet==='discipline'?'Discipline icon':run.symbolSet==='clan'?'Clan icon':k==='action-token'?'Action token '+display:v===display&&!/^\d+$/.test(v)?'Source symbol: '+v:display;symbol.setAttribute('aria-label',symbol.title);child=symbol;
   }
   for(const [mark,tag] of [['b','strong'],['i','em'],['u','u']])if(run.m?.includes(mark)){const sp=el(tag);sp.append(child);child=sp;}
   if(run.tone||run.caps||run.font==='display'||run.weight){const sp=el('span',(run.tone?'tone-'+run.tone+' ':'')+(run.caps?'caps ':'')+(run.font==='display'?'inline-display ':'')+([300,400,500,600,700,800,900].includes(run.weight)?'weight-'+run.weight:''));sp.append(child);child=sp;}
@@ -62,6 +62,7 @@ function renderBlock(b){
  if(b.t==='separator')return el('div','separator');
  if(b.t==='group'||b.t==='cta'){
   const n=el('div',b.t+' '+(b.role||'')+nameClass(b)+(b.row?' source-row':''));
+  if(b.t==='cta'&&b.id==='698663ea741fd63b9ae31591')n.classList.add('defeat-result');
   for(const ch of b.children)n.append(renderBlock(ch));
   if(b.target){n.classList.add('linkblock');n.setAttribute('role','button');n.tabIndex=0;bindTarget(n,b);n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();goto(b.target);}});}
   return n;
@@ -87,14 +88,25 @@ function renderReader(){
  const shell=el('article','reader-shell');const body=el('div','scene-body');
  let hasTitle=false;flattenBlocks(c.blocks,b=>{if(b.t==='text'&&/^(Event Number - Title|Page Title|Title|Introduction|PageTitle)$/i.test(b.name||''))hasTitle=true;});
  if(!hasTitle&&c.kind!=='interlude'&&c.kind!=='back'){const h=el('h1','fallback-title',c.title||c.person||labelFor(c));body.append(h);}
- for(const b of c.blocks)body.append(renderBlock(b));
+ // Render the original End group in a full-width footer. Keep original node order,
+ // authored link targets and the untouched source card object.
+ let ending=null;
+ for(const b of c.blocks){
+  if(b.t==='group'&&slug(b.name)==='main'){
+   const end=b.children.find(x=>x.t==='group'&&slug(x.name)==='end'&&x.children?.some(y=>slug(y.name)==='conclusion-text'));
+   if(end){ending=renderBlock(end);body.append(renderBlock({...b,children:b.children.filter(x=>x!==end)}));continue;}
+  }
+  body.append(renderBlock(b));
+ }
  const lower=el('div','reader-bottom');
  if(c.kind==='interlude'){const idx=current.cards.indexOf(c);lower.append(idx<current.cards.length-1?btn(t('next')+' ›',()=>goto(current.cards[idx+1].id),'story-action'):btn(t('continueChapter'),()=>{p.complete=true;persist();openDeck(catalog.decks.find(x=>x.kind==='chapter').id);},'story-action'));}
  else if(c.kind==='intro'||c.kind==='cover'){const events=current.cards.filter(x=>x.kind==='event');if(c.kind==='cover')lower.append(btn(t('start'),()=>goto(d.start),'story-action'));else if(d.kind==='prologue'&&events.length)lower.append(btn(t('firstEvent'),()=>goto(events.find(x=>x.n===1)?.id||events[0].id),'story-action'));else lower.append(btn(t('selectEvent'),board,'story-action'));}
  else if(c.kind==='conclusion'||c.kind==='back'){lower.append(btn(t('finish'),()=>{p.complete=true;persist();home();},'story-action'));}
  else if(c.kind==='dialogueCover'){const g=current.groups.find(x=>x.id===c.id);if(g?.entry&&g.entry!==c.id)lower.append(btn(t('read'),()=>goto(g.entry),'story-action'));}
  else if(!c.blocks.some(b=>b.target)){let hasLink=false;flattenBlocks(c.blocks,b=>{if(b.target)hasLink=true;});if(!hasLink)lower.append(btn(t('resumeBoard'),board,'story-action'));}
- body.append(lower);shell.append(body);root.append(shell);
+ body.append(lower);shell.append(body);
+ if(ending){shell.classList.add('has-chapter-end');const panel=el('div','scene-body chapter-end-panel');panel.append(ending);shell.append(panel);}
+ root.append(shell);
  const previous=iconButton('‹',t('back'),goBack,'side-arrow side-prev');previous.disabled=!p.history.length;
  const next=iconButton('›',t('next'),()=>{if(p.forward?.length)goForward();else if(c.kind==='interlude'&&current.cards.indexOf(c)<current.cards.length-1)goto(current.cards[current.cards.indexOf(c)+1].id);},'side-arrow side-next');next.disabled=!(p.forward?.length||c.kind==='interlude'&&current.cards.indexOf(c)<current.cards.length-1);
  root.append(previous,next);
@@ -114,6 +126,6 @@ function board(){const body=el('div','board-menu'),p=progress(current.id);body.a
  for(const kind of ['dialogueCover','investigationCover','deductionCover']){const gs=current.groups.filter(g=>g.kind===kind);section(t({dialogueCover:'dialogue',investigationCover:'investigation',deductionCover:'deduction'}[kind]),gs.map((g,i)=>({id:g.entry,label:kind==='dialogueCover'?`${i+1}. ${g.name}`:kind==='investigationCover'?`#${g.number||i+1}`:t('deduction')})));}
  section(t('event'),current.cards.filter(c=>c.kind==='event').map(c=>({id:c.id,label:labelFor(c)})));const form=el('section','page-form');form.append(el('h3','',t('jump')));const select=el('select');select.setAttribute('aria-label',t('jump'));const blank=el('option','',t('choose'));blank.value='';select.append(blank);for(const c of current.cards){if(!['dialogue','investigation','guess','deduction','event'].includes(c.kind))continue;const g=current.groups.find(x=>x.id===c.group);const op=el('option','',`${g?(g.kind==='dialogueCover'?g.name:'#'+(g.number||''))+' · ':''}${labelFor(c)}`);op.value=c.id;select.append(op);}const jump=btn(t('read'),()=>{if(select.value)goto(select.value);},'primary');jump.disabled=true;select.addEventListener('change',()=>jump.disabled=!select.value);form.append(select,jump);body.append(form);const secondary=el('div','actions');secondary.append(btn(t('rules'),rules,'quiet'),btn(t('restart'),()=>{$('dialog').close();restart();},'quiet'));body.append(secondary);const visited=p.visited.map(id=>current.cards.find(c=>c.id===id)).filter(Boolean);section(t('visit'),visited.map(c=>({id:c.id,label:labelFor(c)})));openDialog(t('board'),body);}
 function rules(){const n=el('div','rules-list');for(const [l,f] of [['ruUA','rulebook-uk.pdf'],['ruEN','rulebook-en.pdf']]){const a=el('a','',t(l));a.href='rules/'+f;a.target='_blank';a.rel='noopener';n.append(a);}n.append(el('p','muted',t('ruDE')));openDialog(t('rules'),n);}
-async function cacheOffline(){try{if(!('caches' in window))throw Error();const c=await caches.open('chapters-v016');const paths=['./','index.html','app.js?v=0.1.6','app.css?v=0.1.6','manifest.webmanifest','assets/icon.svg','assets/icon-192.png','assets/icon-512.png','data/catalog.json','data/assets-present.json','data/assets-missing.json'];for(const d of catalog.decks)for(const lang of catalog.languages)paths.push(`data/${lang}/${d.id}.json`);paths.push(...assetIndex);await c.addAll([...new Set(paths)]);alert(t('offlineDone'));}catch{alert(t('offlineErr'));}}
+async function cacheOffline(){try{if(!('caches' in window))throw Error();const c=await caches.open('chapters-v017');const paths=['./','index.html','app.js?v=0.1.7','app.css?v=0.1.7','manifest.webmanifest','assets/icon.svg','assets/icon-192.png','assets/icon-512.png','data/catalog.json','data/assets-present.json','data/assets-missing.json'];for(const d of catalog.decks)for(const lang of catalog.languages)paths.push(`data/${lang}/${d.id}.json`);paths.push(...assetIndex);await c.addAll([...new Set(paths)]);alert(t('offlineDone'));}catch{alert(t('offlineErr'));}}
 $('home').addEventListener('click',home);$('rules').addEventListener('click',rules);$('language').addEventListener('change',async e=>{state.lang=e.target.value;persist();if(view==='reader'&&state.deck)await openDeck(state.deck,progress(state.deck).page);else await home();});
 (async()=>{try{catalog=await json('data/catalog.json');assetIndex=new Set(await json('data/assets-present.json'));missingCount=(await json('data/assets-missing.json')).length;chrome();if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});if(state.deck&&dmeta(state.deck))await openDeck(state.deck);else await home();}catch(e){error(e);}})();

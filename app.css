@@ -24,7 +24,7 @@
  --reading-xheight:0.43;
  --display:"Oswald","Arial Narrow","Liberation Sans Narrow","Roboto Condensed",Arial,sans-serif;
 }
-html:lang(uk){--serif:"Source Serif 4","PT Serif",Cambria,Georgia,"Times New Roman",serif;--reading-size:16.5px;--reading-leading:1.38;--reading-xheight:0.475}
+html:lang(uk){--serif:"EB Garamond","PT Serif",Cambria,Georgia,"Times New Roman",serif;--reading-size:18.5px;--reading-leading:1.32;--reading-xheight:0.40}
 html[data-view="reader"] body{background:var(--gutter);color:var(--ink);text-rendering:optimizeLegibility}
 .scene-body .font-serif strong{font-weight:600}
 .scene-body .font-serif em{font-style:italic}
@@ -231,7 +231,7 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
 .reader-nav-title strong,.reader-nav .reader-language{letter-spacing:.018em}
 @media(max-width:700px){
  html:lang(en),html:lang(de){--reading-size:16px;--reading-leading:1.26}
- html:lang(uk){--reading-size:15.5px;--reading-leading:1.36}
+ html:lang(uk){--reading-size:16.5px;--reading-leading:1.32}
 }
 
 /* Side controls only occupy the reserved desktop gutters. At narrow effective
@@ -247,3 +247,93 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
 .scene-body .node-this-chapter-is-played-solo .tone-red{color:inherit}
 .scene-body .node-table>.source-row:has(> .text-block:only-child) .tone-muted,
 .scene-body .node-table>.source-row:has(> .text-block:only-child) .tone-gold{color:var(--book-reward-ink)}
+
+/* Terminal outcomes, original artwork and conclusion page composition. */
+.scene-body .cta.defeat-result{
+ background:#211d1e;color:var(--ink);border:0;padding:6px 9px;
+}
+.scene-body .defeat-result>.node-container.source-row{
+ display:grid;grid-template-columns:minmax(0,1fr) clamp(44px,8vw,68px);gap:12px;align-items:center;
+}
+.scene-body .defeat-result .node-container{min-width:0}
+.scene-body .defeat-result .text-block{margin:0 0 3px}
+.scene-body .defeat-result .text-block:last-child{margin-bottom:0}
+.scene-body .defeat-result .tone-red{color:#ed777e}
+.scene-body .defeat-result .node-icon{margin:0;text-align:center;line-height:0}
+.scene-body .defeat-result .defeat-skull{
+ display:block;width:100%;aspect-ratio:1;min-width:0;min-height:0;padding:0;border:0;
+ background-color:#d14953;color:transparent;
+ mask:url("upload/images/64ed011e17b7622c4d323360/Booklets/icons/Skull_Black.webp") center/contain no-repeat;
+ -webkit-mask:url("upload/images/64ed011e17b7622c4d323360/Booklets/icons/Skull_Black.webp") center/contain no-repeat;
+}
+/* A short terminal scene ends just above the fixed navigation. Long scenes
+   retain natural document scrolling; the transition never overlays story text. */
+.reader-shell.has-chapter-end{display:flex;flex-direction:column}
+.reader-shell.has-chapter-end>.scene-body:not(.chapter-end-panel){width:100%;flex:1 0 auto}
+.reader-shell>.chapter-end-panel{
+ flex:none;position:relative;width:100%;max-width:none;margin:0;padding:32px 24px 34px;
+ border-top:1px solid var(--book-gold-line);background:linear-gradient(#11111340,#11111340),url("upload/images/64ed011e17b7622c4d323360/Booklets/Background/Marble_Black_SinglePage.webp") center 42%/cover no-repeat;
+ text-align:center;
+}
+.chapter-end-panel::before{
+ content:"☥";position:absolute;top:0;left:50%;transform:translate(-50%,-100%);
+ color:var(--book-gold);font:12px/1 var(--serif);
+}
+.chapter-end-panel .node-conclusion-text{width:100%;max-width:720px;margin:0 auto}
+.chapter-end-panel .node-end-of-chapter{
+ color:var(--book-gold);font:700 18px/1.25 var(--serif);margin:0 0 13px;
+}
+.chapter-end-panel .node-end-of-chapter::after{
+ content:"";display:block;width:114px;max-width:40%;height:1px;background:var(--book-gold-line);margin:10px auto 0;
+}
+.chapter-end-panel .node-you-can-read-the-conclusion,
+.chapter-end-panel .node-start-over{
+ color:var(--ink);font:700 18px/1.3 var(--serif);text-align:center;
+ text-transform:uppercase;text-decoration-color:var(--book-gold);text-underline-offset:3px;letter-spacing:.008em;
+}
+.chapter-end-panel .node-you-can-read-the-conclusion p{font:inherit}
+.chapter-end-panel .node-you-can-read-the-conclusion:hover{color:var(--book-gold)}
+.chapter-end-panel .node-start-over{color:#ed777e}
+/* Use the supplied conclusion background as a background layer, rather than
+   inserting a full-page image before the heading. */
+.reader-conclusion .reader-shell{position:relative;isolation:isolate}
+.reader-conclusion .scene-body{width:100%;padding-top:32px;padding-bottom:38px;position:static}
+.reader-conclusion .scene-body>.node-main>.group.node-background-image{
+ position:absolute;inset:0;z-index:-1;max-width:none;margin:0;overflow:hidden;pointer-events:none;
+}
+.reader-conclusion .scene-body>.node-main>.group.node-background-image>.image{position:absolute;inset:0;max-width:none;margin:0}
+.reader-conclusion .scene-body>.node-main>.group.node-background-image img{
+ display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center;
+}
+.reader-conclusion .scene-body>.node-main>.group.node-background-image::after{
+ content:"";position:absolute;inset:0;background:rgba(15,16,18,.16);pointer-events:none;
+}
+.reader-conclusion .node-title-container>.node-title{font-size:30px;line-height:1.18;margin-bottom:0}
+.reader-conclusion .node-flavor-text{margin:25px 0 30px}
+.reader-conclusion .node-storybook-outro-reward-box{
+ background:var(--book-reward-bg);padding:18px 20px;margin:26px 0 0;
+}
+.reader-conclusion .node-storybook-outro-reward-box .node-reward{color:var(--book-gold);margin-bottom:8px;font-size:18px;font-weight:600}
+.reader-conclusion .node-storybook-outro-reward-box .node-reward .tone-muted{color:var(--book-gold)}
+.reader-conclusion .node-storybook-outro-reward-box .cta.reward{background:transparent;padding:0;margin:4px 0;color:var(--book-reward-ink)}
+.reader-conclusion .node-end-content{margin-top:30px;padding-top:18px;border-top:1px solid var(--book-gold-line);text-align:center}
+.reader-conclusion .node-end-content .font-display{font-size:18px;line-height:1.3}
+.reader-conclusion .scene-body .reader-bottom{justify-content:center;margin-top:15px}
+@media(max-width:700px){
+ .reader-shell>.chapter-end-panel{padding:24px 14px 26px}
+ .chapter-end-panel .node-end-of-chapter,.chapter-end-panel .node-you-can-read-the-conclusion,.chapter-end-panel .node-start-over{font-size:17px}
+ .reader-conclusion .scene-body{padding-top:23px}
+ .reader-conclusion .node-title-container>.node-title{font-size:26px}
+ .reader-conclusion .node-storybook-outro-reward-box{padding:15px 14px}
+}
+
+/* The original End templates sometimes include the same marble asset as an
+   image node. It is already painted as the panel background. */
+.chapter-end-panel .node-end > .image {display:none}
+/* The text and reward stay above the conclusion's decorative background. */
+.reader-conclusion .scene-body > .node-main > .node-content {position:relative;z-index:0}
+/* Render the loss artwork as a single, centered icon in its dedicated column. */
+.scene-body .defeat-result > .node-container.source-row > .node-container.source-row {
+ display:flex;align-items:center;justify-content:center;
+}
+.scene-body .defeat-result .node-icon {width:100%;max-width:68px}
