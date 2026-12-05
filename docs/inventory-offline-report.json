@@ -1,0 +1,46 @@
+{
+  "version": "0.1.15",
+  "browser": "156.0.8078.79",
+  "status": "PASS",
+  "languages": [],
+  "errors": [],
+  "missingResources": [],
+  "screenshots": [],
+  "targets": [
+    {
+      "name": "Campaign Introduction page 5",
+      "deck": "68acbb29d372150b837702e8",
+      "id": "68acc7cdd372150b837753f7"
+    },
+    {
+      "name": "Alex and his client D.7",
+      "deck": "651d9b65838075da23bf5111",
+      "id": "651db196838075da23bf86b9"
+    },
+    {
+      "name": "Alex D.3",
+      "deck": "651d9b65838075da23bf5111",
+      "id": "651db1f2838075da23bf87c2"
+    }
+  ],
+  "race": null,
+  "offline": {
+    "status": "PASS",
+    "cacheNames": [
+      "chapters-v0115"
+    ],
+    "referencePaths": [
+      "http://127.0.0.1:43627/data/references/uk/alex-inventory.json?v=0.1.15",
+      "http://127.0.0.1:43627/data/references/en/alex-inventory.json?v=0.1.15",
+      "http://127.0.0.1:43627/data/references/de/alex-inventory.json?v=0.1.15"
+    ],
+    "totalCachedRequests": 293,
+    "languages": [
+      "uk",
+      "en",
+      "de"
+    ],
+    "mode": "Actual SW, full cache button, context offline, reload then reference open and language switches"
+  },
+  "fonts": "External Google fonts blocked; inventory tables and menu controls use system UI font"
+}

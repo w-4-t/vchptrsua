@@ -1,0 +1,69 @@
+{
+  "version": "0.1.15",
+  "browser": "156.0.8078.79",
+  "status": "PASS",
+  "languages": [],
+  "errors": [],
+  "missingResources": [],
+  "screenshots": [
+    "/workspace/scratch/971a54a180d8/alex-inventory/qa/screenshots/uk-campaign-intro-p5-scroll.png"
+  ],
+  "targets": [
+    {
+      "name": "Campaign Introduction page 5",
+      "deck": "68acbb29d372150b837702e8",
+      "id": "68acc7cdd372150b837753f7"
+    },
+    {
+      "name": "Alex and his client D.7",
+      "deck": "651d9b65838075da23bf5111",
+      "id": "651db196838075da23bf86b9"
+    },
+    {
+      "name": "Alex D.3",
+      "deck": "651d9b65838075da23bf5111",
+      "id": "651db1f2838075da23bf87c2"
+    }
+  ],
+  "race": null,
+  "offline": null,
+  "fonts": "External Google fonts blocked; inventory tables and menu controls use system UI font",
+  "scroll": [
+    {
+      "context": "Campaign Introduction page 5",
+      "id": "68acc7cdd372150b837753f7",
+      "before": 940,
+      "beforeClick": 940,
+      "after": 940,
+      "viewport": {
+        "width": 480,
+        "height": 600
+      },
+      "visibleImagesSettled": true
+    },
+    {
+      "context": "Alex and his client D.7",
+      "id": "651db196838075da23bf86b9",
+      "before": 195,
+      "beforeClick": 8,
+      "after": 195,
+      "viewport": {
+        "width": 480,
+        "height": 400
+      },
+      "visibleImagesSettled": true
+    },
+    {
+      "context": "Alex D.3",
+      "id": "651db1f2838075da23bf87c2",
+      "before": 309,
+      "beforeClick": 309,
+      "after": 309,
+      "viewport": {
+        "width": 480,
+        "height": 400
+      },
+      "visibleImagesSettled": true
+    }
+  ]
+}

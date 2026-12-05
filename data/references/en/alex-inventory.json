@@ -1,0 +1,256 @@
+{
+  "id": "alex-inventory",
+  "title": "Alex’s Inventory",
+  "introduction": [
+    "Use the stock list for the campaign stage you have reached. Unlocking a later section keeps the earlier stock available."
+  ],
+  "sections": [
+    {
+      "id": "initial",
+      "title": "Section 1",
+      "availability": "Available from the campaign introduction",
+      "items": [
+        {
+          "id": "650313a9badc531267cdffb2",
+          "number": 1,
+          "name": "Molotov Cocktail",
+          "boons": 1
+        },
+        {
+          "id": "6503149bbadc531267ce0282",
+          "number": 2,
+          "name": "Dog Whistle",
+          "boons": 1
+        },
+        {
+          "id": "6503149dbadc531267ce028b",
+          "number": 3,
+          "name": "Brass Knuckles",
+          "boons": 2
+        },
+        {
+          "id": "6503149ebadc531267ce0295",
+          "number": 4,
+          "name": "Handgun",
+          "boons": 1
+        },
+        {
+          "id": "6503149ebadc531267ce02a0",
+          "number": 5,
+          "name": "Bowie Knife",
+          "boons": 2
+        },
+        {
+          "id": "6503149fbadc531267ce02ac",
+          "number": 6,
+          "name": "Baseball Bat",
+          "boons": 2
+        },
+        {
+          "id": "6503149fbadc531267ce02b9",
+          "number": 7,
+          "name": "Hockey Stick",
+          "boons": 1
+        },
+        {
+          "id": "650314a0badc531267ce02c7",
+          "number": 8,
+          "name": "Taser Gun",
+          "boons": 2
+        },
+        {
+          "id": "650314a0badc531267ce02d6",
+          "number": 9,
+          "name": "Flashlight",
+          "boons": 2
+        },
+        {
+          "id": "650314a1badc531267ce02e6",
+          "number": 10,
+          "name": "Blood Vial",
+          "boons": 1
+        },
+        {
+          "id": "650314a1badc531267ce02f8",
+          "number": 11,
+          "name": "Alchemy Potion - Protean",
+          "boons": 2
+        },
+        {
+          "id": "6503192fbadc531267ce0b72",
+          "number": 12,
+          "name": "Shotgun",
+          "boons": 3
+        },
+        {
+          "id": "6503192fbadc531267ce0b85",
+          "number": 13,
+          "name": "Butterfly Knife",
+          "boons": 3
+        }
+      ]
+    },
+    {
+      "id": "interlude-1",
+      "title": "Section 2",
+      "availability": "Available after the first interlude",
+      "items": [
+        {
+          "id": "6503192fbadc531267ce0b99",
+          "number": 14,
+          "name": "Kevlar Vest",
+          "boons": 3
+        },
+        {
+          "id": "65031930badc531267ce0bae",
+          "number": 15,
+          "name": "Alchemy Potion - Potence",
+          "boons": 3
+        },
+        {
+          "id": "65031930badc531267ce0bc4",
+          "number": 16,
+          "name": "Alchemy Potion - Celerity",
+          "boons": 3
+        },
+        {
+          "id": "65031930badc531267ce0bdb",
+          "number": 17,
+          "name": "Stake",
+          "boons": 1
+        },
+        {
+          "id": "65031930badc531267ce0bf3",
+          "number": 18,
+          "name": "Machete",
+          "boons": 3
+        },
+        {
+          "id": "65031930badc531267ce0c0c",
+          "number": 19,
+          "name": "Blood Bag",
+          "boons": 3
+        },
+        {
+          "id": "65031931badc531267ce0c26",
+          "number": 20,
+          "name": "Elder's Blood",
+          "boons": 5
+        },
+        {
+          "id": "65031931badc531267ce0c41",
+          "number": 21,
+          "name": "Werewolf Blood",
+          "boons": 5
+        },
+        {
+          "id": "65031931badc531267ce0c5d",
+          "number": 22,
+          "name": "Handcuffs",
+          "boons": 2
+        },
+        {
+          "id": "65031932badc531267ce0c7a",
+          "number": 23,
+          "name": "Smart Glasses",
+          "boons": 3
+        },
+        {
+          "id": "65031934badc531267ce0c98",
+          "number": 24,
+          "name": "RIFLE",
+          "boons": 4
+        },
+        {
+          "id": "65031934badc531267ce0cb7",
+          "number": 25,
+          "name": "Night Vision Goggles",
+          "boons": 3
+        }
+      ]
+    },
+    {
+      "id": "interlude-2",
+      "title": "Section 3",
+      "availability": "Available after the second interlude",
+      "items": [
+        {
+          "id": "65031935badc531267ce0cd7",
+          "number": 26,
+          "name": "Alchemy Potion - Dark Ritual",
+          "boons": 5
+        },
+        {
+          "id": "65031936badc531267ce0cf8",
+          "number": 27,
+          "name": "Alchemy Potion - Auspex",
+          "boons": 3
+        },
+        {
+          "id": "65031936badc531267ce0d1a",
+          "number": 28,
+          "name": "Stake Launcher",
+          "boons": 3
+        },
+        {
+          "id": "65031937badc531267ce0d3d",
+          "number": 29,
+          "name": "Smoke Bomb",
+          "boons": 2
+        },
+        {
+          "id": "65031937badc531267ce0d61",
+          "number": 30,
+          "name": "Sawed-off Shotgun",
+          "boons": 5
+        },
+        {
+          "id": "6503217abadc531267ce1f25",
+          "number": 31,
+          "name": "Sound Bomb",
+          "boons": 3
+        },
+        {
+          "id": "6503217dbadc531267ce1f4b",
+          "number": 32,
+          "name": "MAGE BLOOD",
+          "boons": 5
+        },
+        {
+          "id": "6503217ebadc531267ce1f72",
+          "number": 33,
+          "name": "Nano Tech Blood",
+          "boons": 5
+        },
+        {
+          "id": "6503217fbadc531267ce1f9a",
+          "number": 34,
+          "name": "Drone With Bomb",
+          "boons": 5
+        },
+        {
+          "id": "65032180badc531267ce1fc3",
+          "number": 35,
+          "name": "Hacker Laptop",
+          "boons": 5
+        },
+        {
+          "id": "65032181badc531267ce1fed",
+          "number": 36,
+          "name": "X-Ray Polaroid",
+          "boons": 5
+        },
+        {
+          "id": "65032181badc531267ce2018",
+          "number": 37,
+          "name": "Watch With Garrote",
+          "boons": 5
+        }
+      ]
+    }
+  ],
+  "source": {
+    "deck": "652d5d0d838075da23c463b3",
+    "card": "656e331b89231f88c30b93f6"
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "version": "0.1.14",
+  "browser": "156.0.8078.79",
+  "languages": [
+    {
+      "language": "uk",
+      "openingLabels": [
+        "E.1 — Носферату — ЛУЧІАННА РІЧЧІ",
+        "E.2 — Вентру — САМУЕЛЬ АРМСТРОНГ",
+        "E.3 — Ґанґрел — АРЕН КОНВЕЙ",
+        "E.4 — Малкавіан — ГАРОЛЬД БОЛЬЄ",
+        "E.5 — Тореадор — НІКО МІЛЛЕР",
+        "E.6 — Бруха — ТОМАС ШАРТРАН",
+        "E.7 — Тремер — ДЖЕЙД ЛІНЬ-ДЮПЛЕССІ",
+        "E.8 — Каітіфф — ҐЕЙБ ТРАМБЛЕ"
+      ],
+      "openingLinks": [
+        "6531b43b779575d19d0c01e7",
+        "6531b49c779575d19d0c05c4",
+        "6531b4af779575d19d0c064d",
+        "6531b4bb779575d19d0c06cd",
+        "6531b4bd779575d19d0c074d",
+        "6531b4c2779575d19d0c07ce",
+        "6531b4c3779575d19d0c0850",
+        "6531b4c6779575d19d0c08d3"
+      ],
+      "boardLinks": [
+        "6531b43b779575d19d0c01e7",
+        "6531b49c779575d19d0c05c4",
+        "6531b4af779575d19d0c064d",
+        "6531b4bb779575d19d0c06cd",
+        "6531b4bd779575d19d0c074d",
+        "6531b4c2779575d19d0c07ce",
+        "6531b4c3779575d19d0c0850",
+        "6531b4c6779575d19d0c08d3"
+      ],
+      "selectLinks": [
+        "6531b43b779575d19d0c01e7",
+        "6531b49c779575d19d0c05c4",
+        "6531b4af779575d19d0c064d",
+        "6531b4bb779575d19d0c06cd",
+        "6531b4bd779575d19d0c074d",
+        "6531b4c2779575d19d0c07ce",
+        "6531b4c3779575d19d0c0850",
+        "6531b4c6779575d19d0c08d3"
+      ],
+      "investigations": [
+        {
+          "label": "ТІПІ",
+          "target": "6531afd6779575d19d0be122"
+        },
+        {
+          "label": "#1 — ДИВАН",
+          "target": "65200fb4838075da23c0bfb7"
+        },
+        {
+          "label": "#2 — СТІЛ",
+          "target": "65201036838075da23c0c1cc"
+        },
+        {
+          "label": "#3 — КОМП’ЮТЕР",
+          "target": "652010db838075da23c0c4b8"
+        },
+        {
+          "label": "#4 — ПОЛИЦЯ",
+          "target": "6520111c838075da23c0c6fb"
+        }
+      ],
+      "layouts": [
+        {
+          "failures": [],
+          "viewport": 960,
+          "dialogWidth": 620,
+          "scrollWidth": 618,
+          "clientWidth": 618
+        },
+        {
+          "failures": [],
+          "viewport": 960,
+          "dialogWidth": 620,
+          "scrollWidth": 618,
+          "clientWidth": 618
+        },
+        {
+          "failures": [],
+          "viewport": 480,
+          "dialogWidth": 442,
+          "scrollWidth": 440,
+          "clientWidth": 440
+        },
+        {
+          "failures": [],
+          "viewport": 480,
+          "dialogWidth": 442,
+          "scrollWidth": 440,
+          "clientWidth": 440
+        }
+      ],
+      "reloadPreservesState": true,
+      "visitedTitlesOnly": true,
+      "prologueFirstEvent": true,
+      "chapter2FirstEvent": true
+    },
+    {
+      "language": "en",
+      "openingLabels": [
+        "E.1 — Nosferatu — LUCIANNA RICCI",
+        "E.2 — Ventrue — SAMUEL ARMSTRONG",
+        "E.3 — Gangrel — AREN KONWAY",
+        "E.4 — Malkavian — HAROLD BEAULIEU",
+        "E.5 — Toreador — NICO MILLER",
+        "E.6 — Brujah — THOMAS CHARTRAND",
+        "E.7 — Tremere — JADE LINH-DUPLESSIS",
+        "E.8 — Caitiff — GABE TREMBLAY"
+      ],
+      "openingLinks": [
+        "6531b43b779575d19d0c01e7",
+        "6531b49c779575d19d0c05c4",
+        "6531b4af779575d19d0c064d",
+        "6531b4bb779575d19d0c06cd",
+        "6531b4bd779575d19d0c074d",
+        "6531b4c2779575d19d0c07ce",
+        "6531b4c3779575d19d0c0850",
+        "6531b4c6779575d19d0c08d3"
+      ],
+      "boardLinks": [
+        "6531b43b779575d19d0c01e7",
+        "6531b49c779575d19d0c05c4",
+        "6531b4af779575d19d0c064d",
+        "6531b4bb779575d19d0c06cd",
+        "6531b4bd779575d19d0c074d",
+        "6531b4c2779575d19d0c07ce",
+        "6531b4c3779575d19d0c0850",
+        "6531b4c6779575d19d0c08d3"
+      ],
+      "selectLinks": [
+        "6531b43b779575d19d0c01e7",
+        "6531b49c779575d19d0c05c4",
+        "6531b4af779575d19d0c064d",
+        "6531b4bb779575d19d0c06cd",
+        "6531b4bd779575d19d0c074d",
+        "6531b4c2779575d19d0c07ce",
+        "6531b4c3779575d19d0c0850",
+        "6531b4c6779575d19d0c08d3"
+      ],
+      "investigations": [
+        {
+          "label": "TEPEE ",
+          "target": "6531afd6779575d19d0be122"
+        },
+        {
+          "label": "#1 — SOFA",
+          "target": "65200fb4838075da23c0bfb7"
+        },
+        {
+          "label": "#2 — DESK",
+          "target": "65201036838075da23c0c1cc"
+        },
+        {
+          "label": "#3 — COMPUTER",
+          "target": "652010db838075da23c0c4b8"
+        },
+        {
+          "label": "#4 — SHELF",
+          "target": "6520111c838075da23c0c6fb"
+        }
+      ],
+      "layouts": [
+        {
+          "failures": [],
+          "viewport": 960,
+          "dialogWidth": 620,
+          "scrollWidth": 618,
+          "clientWidth": 618
+        },
+        {
+          "failures": [],
+          "viewport": 960,
+          "dialogWidth": 620,
+          "scrollWidth": 618,
+          "clientWidth": 618
+        },
+        {
+          "failures": [],
+          "viewport": 480,
+          "dialogWidth": 442,
+          "scrollWidth": 440,
+          "clientWidth": 440
+        },
+        {
+          "failures": [],
+          "viewport": 480,
+          "dialogWidth": 442,
+          "scrollWidth": 440,
+          "clientWidth": 440
+        }
+      ],
+      "reloadPreservesState": true,
+      "visitedTitlesOnly": true,
+      "prologueFirstEvent": true,
+      "chapter2FirstEvent": true
+    },
+    {
+      "language": "de",
+      "openingLabels": [
+        "E.1 — Nosferatu — LUCIANNA RICCI",
+        "E.2 — Ventrue — SAMUEL ARMSTRONG",
+        "E.3 — Gangrel — AREN KONWAY",
+        "E.4 — Malkavianer — HAROLD BEAULIEU",
+        "E.5 — Toreador — NICO MILLER",
+        "E.6 — Brujah — THOMAS CHARTRAND",
+        "E.7 — Tremere — JADE LINH-DUPLESSIS",
+        "E.8 — Caitiff — GABE TREMBLAY"
+      ],
+      "openingLinks": [
+        "6531b43b779575d19d0c01e7",
+        "6531b49c779575d19d0c05c4",
+        "6531b4af779575d19d0c064d",
+        "6531b4bb779575d19d0c06cd",
+        "6531b4bd779575d19d0c074d",
+        "6531b4c2779575d19d0c07ce",
+        "6531b4c3779575d19d0c0850",
+        "6531b4c6779575d19d0c08d3"
+      ],
+      "boardLinks": [
+        "6531b43b779575d19d0c01e7",
+        "6531b49c779575d19d0c05c4",
+        "6531b4af779575d19d0c064d",
+        "6531b4bb779575d19d0c06cd",
+        "6531b4bd779575d19d0c074d",
+        "6531b4c2779575d19d0c07ce",
+        "6531b4c3779575d19d0c0850",
+        "6531b4c6779575d19d0c08d3"
+      ],
+      "selectLinks": [
+        "6531b43b779575d19d0c01e7",
+        "6531b49c779575d19d0c05c4",
+        "6531b4af779575d19d0c064d",
+        "6531b4bb779575d19d0c06cd",
+        "6531b4bd779575d19d0c074d",
+        "6531b4c2779575d19d0c07ce",
+        "6531b4c3779575d19d0c0850",
+        "6531b4c6779575d19d0c08d3"
+      ],
+      "investigations": [
+        {
+          "label": "DAS TIPI",
+          "target": "6531afd6779575d19d0be122"
+        },
+        {
+          "label": "#1 — SOFA",
+          "target": "65200fb4838075da23c0bfb7"
+        },
+        {
+          "label": "#2 — SCHREIBTISCH",
+          "target": "65201036838075da23c0c1cc"
+        },
+        {
+          "label": "#3 — COMPUTER",
+          "target": "652010db838075da23c0c4b8"
+        },
+        {
+          "label": "#4 — Regal",
+          "target": "6520111c838075da23c0c6fb"
+        }
+      ],
+      "layouts": [
+        {
+          "failures": [],
+          "viewport": 960,
+          "dialogWidth": 620,
+          "scrollWidth": 618,
+          "clientWidth": 618
+        },
+        {
+          "failures": [],
+          "viewport": 960,
+          "dialogWidth": 620,
+          "scrollWidth": 618,
+          "clientWidth": 618
+        },
+        {
+          "failures": [],
+          "viewport": 480,
+          "dialogWidth": 442,
+          "scrollWidth": 440,
+          "clientWidth": 440
+        },
+        {
+          "failures": [],
+          "viewport": 480,
+          "dialogWidth": 442,
+          "scrollWidth": 440,
+          "clientWidth": 440
+        }
+      ],
+      "reloadPreservesState": true,
+      "visitedTitlesOnly": true,
+      "prologueFirstEvent": true,
+      "chapter2FirstEvent": true
+    }
+  ],
+  "errors": [],
+  "missingResources": [],
+  "seed": "v0.1.13 localStorage schema; original history, visited, and another deck retained",
+  "fonts": "External font requests blocked; menus use system UI font",
+  "serviceWorkers": "blocked for isolated UI checks",
+  "status": "PASS"
+}

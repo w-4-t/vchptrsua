@@ -708,3 +708,50 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
  color:inherit;
  vertical-align:middle;
 }
+
+/* Named navigation entries wrap within the dialog at narrow widths. */
+.opening-events .named-pages,
+.board-menu .named-pages{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.opening-events .named-pages button,
+.board-menu .named-pages button{width:100%;min-width:0;text-align:left;white-space:normal;overflow-wrap:anywhere}
+.board-menu .actions button{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.page-form select{min-width:0;max-width:100%}
+
+/* Shared references do not change the active scenario or its history. */
+.reference-access{margin:0 0 30px}
+.reference-access h2{margin-bottom:12px}
+.reference-actions button{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.reference-view{max-width:900px;margin:0 auto;color:var(--text)}
+.reference-heading{margin-bottom:22px}
+.reference-heading .eyebrow{margin-top:24px}
+.reference-heading h1{margin:6px 0 0;line-height:1.2;overflow-wrap:anywhere}
+.reference-back{max-width:100%;white-space:normal}
+.reference-introduction{font-family:var(--serif);font-size:21px;line-height:1.4;color:var(--ink);margin-bottom:24px}
+.reference-introduction p{margin:0 0 12px}
+.inventory-section{margin:14px 0;border:1px solid var(--line);border-radius:9px;background:var(--panel);overflow:hidden}
+.inventory-section>summary{padding:17px 18px;cursor:pointer;list-style-position:outside;margin-left:20px;color:var(--gold)}
+.inventory-section-heading{display:inline-grid;max-width:calc(100% - 14px);gap:5px;vertical-align:top;color:var(--text)}
+.inventory-section-title{font-size:17px;font-weight:650;overflow-wrap:anywhere}
+.inventory-availability{font-size:14px;line-height:1.45;color:var(--muted);overflow-wrap:anywhere}
+.inventory-section[open]>summary{border-bottom:1px solid var(--line)}
+.inventory-section>summary:focus-visible{outline:2px solid var(--gold);outline-offset:-4px}
+.inventory-table{width:100%;table-layout:fixed;border-collapse:collapse;text-align:left;font-size:15px;line-height:1.4}
+.inventory-table th,.inventory-table td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+.inventory-table thead th{font-size:12px;color:var(--muted);font-weight:650;background:rgba(255,255,255,.025)}
+.inventory-table thead th:first-child{width:70px}
+.inventory-table thead th:last-child{width:85px;text-align:right}
+.inventory-table .inventory-name{font-weight:500}
+.inventory-table .inventory-number{color:var(--muted);font-variant-numeric:tabular-nums}
+.inventory-table .inventory-price{text-align:right;font-weight:650;font-variant-numeric:tabular-nums;color:var(--gold)}
+.inventory-table tbody tr:last-child>*{border-bottom:0}
+.inventory-table tbody tr:hover{background:rgba(255,255,255,.025)}
+.reference-footer{margin-top:24px}
+.reference-link:focus-visible{outline:2px solid var(--book-gold);outline-offset:4px}
+@media(max-width:600px){
+ .reference-heading h1{font-size:29px}
+ .reference-introduction{font-size:20px}
+ .inventory-section>summary{padding:14px 11px;margin-left:19px}
+ .inventory-table th,.inventory-table td{padding:11px 10px}
+ .inventory-table thead th:first-child{width:48px}
+ .inventory-table thead th:last-child{width:65px}
+}

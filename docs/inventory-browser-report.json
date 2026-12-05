@@ -1,0 +1,224 @@
+{
+  "version": "0.1.15",
+  "browser": "156.0.8078.79",
+  "status": "PASS",
+  "languages": [
+    {
+      "lang": "uk",
+      "home": true,
+      "board": true,
+      "direct": [
+        {
+          "context": "Campaign Introduction page 5",
+          "id": "68acc7cdd372150b837753f7",
+          "activation": "click",
+          "scroll": 0
+        },
+        {
+          "context": "Alex and his client D.7",
+          "id": "651db196838075da23bf86b9",
+          "activation": "Enter",
+          "scroll": 0
+        },
+        {
+          "context": "Alex D.3",
+          "id": "651db1f2838075da23bf87c2",
+          "activation": "Space",
+          "scroll": 0
+        }
+      ],
+      "languageSwitch": true,
+      "reload": true,
+      "layouts": [
+        {
+          "width": 960,
+          "issues": []
+        },
+        {
+          "width": 480,
+          "issues": []
+        }
+      ],
+      "rows": [
+        13,
+        12,
+        12
+      ]
+    },
+    {
+      "lang": "en",
+      "home": true,
+      "board": true,
+      "direct": [
+        {
+          "context": "Campaign Introduction page 5",
+          "id": "68acc7cdd372150b837753f7",
+          "activation": "click",
+          "scroll": 0
+        },
+        {
+          "context": "Alex and his client D.7",
+          "id": "651db196838075da23bf86b9",
+          "activation": "Enter",
+          "scroll": 0
+        },
+        {
+          "context": "Alex D.3",
+          "id": "651db1f2838075da23bf87c2",
+          "activation": "Space",
+          "scroll": 0
+        }
+      ],
+      "languageSwitch": true,
+      "reload": true,
+      "layouts": [
+        {
+          "width": 960,
+          "issues": []
+        },
+        {
+          "width": 480,
+          "issues": []
+        }
+      ],
+      "rows": [
+        13,
+        12,
+        12
+      ]
+    },
+    {
+      "lang": "de",
+      "home": true,
+      "board": true,
+      "direct": [
+        {
+          "context": "Campaign Introduction page 5",
+          "id": "68acc7cdd372150b837753f7",
+          "activation": "click",
+          "scroll": 0
+        },
+        {
+          "context": "Alex and his client D.7",
+          "id": "651db196838075da23bf86b9",
+          "activation": "Enter",
+          "scroll": 0
+        },
+        {
+          "context": "Alex D.3",
+          "id": "651db1f2838075da23bf87c2",
+          "activation": "Space",
+          "scroll": 0
+        }
+      ],
+      "languageSwitch": true,
+      "reload": true,
+      "layouts": [
+        {
+          "width": 960,
+          "issues": []
+        },
+        {
+          "width": 480,
+          "issues": []
+        }
+      ],
+      "rows": [
+        13,
+        12,
+        12
+      ]
+    }
+  ],
+  "errors": [],
+  "missingResources": [],
+  "screenshots": [
+    "/workspace/scratch/971a54a180d8/alex-inventory/qa/screenshots/uk-inventory-960.png",
+    "/workspace/scratch/971a54a180d8/alex-inventory/qa/screenshots/uk-inventory-480.png"
+  ],
+  "targets": [
+    {
+      "name": "Campaign Introduction page 5",
+      "deck": "68acbb29d372150b837702e8",
+      "id": "68acc7cdd372150b837753f7"
+    },
+    {
+      "name": "Alex and his client D.7",
+      "deck": "651d9b65838075da23bf5111",
+      "id": "651db196838075da23bf86b9"
+    },
+    {
+      "name": "Alex D.3",
+      "deck": "651d9b65838075da23bf5111",
+      "id": "651db1f2838075da23bf87c2"
+    }
+  ],
+  "race": "PASS: delayed reference fetch cannot override Home",
+  "offline": null,
+  "fonts": "External Google fonts blocked; inventory tables and menu controls use system UI font",
+  "sourceCommandOccurrences": [
+    {
+      "lang": "uk",
+      "deck": "68acbb29d372150b837702e8",
+      "card": "68acc7cdd372150b837753f7",
+      "n": 5,
+      "command": "66e3245e39261b501dad85c0"
+    },
+    {
+      "lang": "uk",
+      "deck": "651d9b65838075da23bf5111",
+      "card": "651db196838075da23bf86b9",
+      "n": 7,
+      "command": "651adfed838075da23beb54c"
+    },
+    {
+      "lang": "uk",
+      "deck": "651d9b65838075da23bf5111",
+      "card": "651db1f2838075da23bf87c2",
+      "n": 3,
+      "command": "651adfed838075da23beb54c"
+    },
+    {
+      "lang": "en",
+      "deck": "68acbb29d372150b837702e8",
+      "card": "68acc7cdd372150b837753f7",
+      "n": 5,
+      "command": "66e3245e39261b501dad85c0"
+    },
+    {
+      "lang": "en",
+      "deck": "651d9b65838075da23bf5111",
+      "card": "651db196838075da23bf86b9",
+      "n": 7,
+      "command": "651adfed838075da23beb54c"
+    },
+    {
+      "lang": "en",
+      "deck": "651d9b65838075da23bf5111",
+      "card": "651db1f2838075da23bf87c2",
+      "n": 3,
+      "command": "651adfed838075da23beb54c"
+    },
+    {
+      "lang": "de",
+      "deck": "68acbb29d372150b837702e8",
+      "card": "68acc7cdd372150b837753f7",
+      "n": 5,
+      "command": "66e3245e39261b501dad85c0"
+    },
+    {
+      "lang": "de",
+      "deck": "651d9b65838075da23bf5111",
+      "card": "651db196838075da23bf86b9",
+      "n": 7,
+      "command": "651adfed838075da23beb54c"
+    },
+    {
+      "lang": "de",
+      "deck": "651d9b65838075da23bf5111",
+      "card": "651db1f2838075da23bf87c2",
+      "n": 3,
+      "command": "651adfed838075da23beb54c"
+    }
+  ]
+}

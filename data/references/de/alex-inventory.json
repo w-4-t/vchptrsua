@@ -1,0 +1,256 @@
+{
+  "id": "alex-inventory",
+  "title": "Alex’ Inventar",
+  "introduction": [
+    "Wählt Gegenstände aus den für euren Kampagnenfortschritt verfügbaren Abschnitten. Bereits freigeschaltete Abschnitte bleiben auch später verfügbar."
+  ],
+  "sections": [
+    {
+      "id": "initial",
+      "title": "Abschnitt 1",
+      "availability": "Ab der Kampagneneinführung verfügbar",
+      "items": [
+        {
+          "id": "650313a9badc531267cdffb2",
+          "number": 1,
+          "name": "MOLOTOWCOCKTAIL",
+          "boons": 1
+        },
+        {
+          "id": "6503149bbadc531267ce0282",
+          "number": 2,
+          "name": "HUNDEPFEIFE",
+          "boons": 1
+        },
+        {
+          "id": "6503149dbadc531267ce028b",
+          "number": 3,
+          "name": "MESSINGSCHLAGRING",
+          "boons": 2
+        },
+        {
+          "id": "6503149ebadc531267ce0295",
+          "number": 4,
+          "name": "HANDFEUERWAFFE",
+          "boons": 1
+        },
+        {
+          "id": "6503149ebadc531267ce02a0",
+          "number": 5,
+          "name": "BOWIEMESSER",
+          "boons": 2
+        },
+        {
+          "id": "6503149fbadc531267ce02ac",
+          "number": 6,
+          "name": "BASEBALLSCHLÄGER",
+          "boons": 2
+        },
+        {
+          "id": "6503149fbadc531267ce02b9",
+          "number": 7,
+          "name": "EISHOCKEYSCHLÄGER",
+          "boons": 1
+        },
+        {
+          "id": "650314a0badc531267ce02c7",
+          "number": 8,
+          "name": "ELEKTROSCHOCKER",
+          "boons": 2
+        },
+        {
+          "id": "650314a0badc531267ce02d6",
+          "number": 9,
+          "name": "TASCHENLAMPE",
+          "boons": 2
+        },
+        {
+          "id": "650314a1badc531267ce02e6",
+          "number": 10,
+          "name": "PHIOLE MIT BLUT",
+          "boons": 1
+        },
+        {
+          "id": "650314a1badc531267ce02f8",
+          "number": 11,
+          "name": "ALCHEMIETRANK – GESTALTWANDEL",
+          "boons": 2
+        },
+        {
+          "id": "6503192fbadc531267ce0b72",
+          "number": 12,
+          "name": "SCHROTFLINTE",
+          "boons": 3
+        },
+        {
+          "id": "6503192fbadc531267ce0b85",
+          "number": 13,
+          "name": "SCHMETTERLINGSMESSER",
+          "boons": 3
+        }
+      ]
+    },
+    {
+      "id": "interlude-1",
+      "title": "Abschnitt 2",
+      "availability": "Nach dem ersten Zwischenspiel verfügbar",
+      "items": [
+        {
+          "id": "6503192fbadc531267ce0b99",
+          "number": 14,
+          "name": "KEVLARWESTE",
+          "boons": 3
+        },
+        {
+          "id": "65031930badc531267ce0bae",
+          "number": 15,
+          "name": "ALCHEMIETRANK - STÄRKE",
+          "boons": 3
+        },
+        {
+          "id": "65031930badc531267ce0bc4",
+          "number": 16,
+          "name": "ALCHEMIETRANK – GESCHWINDIGKEIT",
+          "boons": 3
+        },
+        {
+          "id": "65031930badc531267ce0bdb",
+          "number": 17,
+          "name": "PFLOCK",
+          "boons": 1
+        },
+        {
+          "id": "65031930badc531267ce0bf3",
+          "number": 18,
+          "name": "Machete",
+          "boons": 3
+        },
+        {
+          "id": "65031930badc531267ce0c0c",
+          "number": 19,
+          "name": "BLUTKONSERVE",
+          "boons": 3
+        },
+        {
+          "id": "65031931badc531267ce0c26",
+          "number": 20,
+          "name": "AHNENBLUT",
+          "boons": 5
+        },
+        {
+          "id": "65031931badc531267ce0c41",
+          "number": 21,
+          "name": "WERWOLFSBLUT",
+          "boons": 5
+        },
+        {
+          "id": "65031931badc531267ce0c5d",
+          "number": 22,
+          "name": "HANDSCHELLEN",
+          "boons": 2
+        },
+        {
+          "id": "65031932badc531267ce0c7a",
+          "number": 23,
+          "name": "SMARTBRILLE",
+          "boons": 3
+        },
+        {
+          "id": "65031934badc531267ce0c98",
+          "number": 24,
+          "name": "GEWEHR",
+          "boons": 4
+        },
+        {
+          "id": "65031934badc531267ce0cb7",
+          "number": 25,
+          "name": "NACHTSICHTGERÄT",
+          "boons": 3
+        }
+      ]
+    },
+    {
+      "id": "interlude-2",
+      "title": "Abschnitt 3",
+      "availability": "Nach dem zweiten Zwischenspiel verfügbar",
+      "items": [
+        {
+          "id": "65031935badc531267ce0cd7",
+          "number": 26,
+          "name": "ALCHEMIETRANK - DUNKLES RITUAL",
+          "boons": 5
+        },
+        {
+          "id": "65031936badc531267ce0cf8",
+          "number": 27,
+          "name": "ALCHEMIETRANK – AUSPEX",
+          "boons": 3
+        },
+        {
+          "id": "65031936badc531267ce0d1a",
+          "number": 28,
+          "name": "PFLOCKWERFER",
+          "boons": 3
+        },
+        {
+          "id": "65031937badc531267ce0d3d",
+          "number": 29,
+          "name": "RAUCHBOMBE",
+          "boons": 2
+        },
+        {
+          "id": "65031937badc531267ce0d61",
+          "number": 30,
+          "name": "ABGESÄGTE SCHROTFLINTE",
+          "boons": 5
+        },
+        {
+          "id": "6503217abadc531267ce1f25",
+          "number": 31,
+          "name": "SCHALLGRANATE",
+          "boons": 3
+        },
+        {
+          "id": "6503217dbadc531267ce1f4b",
+          "number": 32,
+          "name": "MAGUSBLUT",
+          "boons": 5
+        },
+        {
+          "id": "6503217ebadc531267ce1f72",
+          "number": 33,
+          "name": "NANOTECHBLUT",
+          "boons": 5
+        },
+        {
+          "id": "6503217fbadc531267ce1f9a",
+          "number": 34,
+          "name": "DROHNE MIT BOMBE",
+          "boons": 5
+        },
+        {
+          "id": "65032180badc531267ce1fc3",
+          "number": 35,
+          "name": "HACKER-LAPTOP",
+          "boons": 5
+        },
+        {
+          "id": "65032181badc531267ce1fed",
+          "number": 36,
+          "name": "RÖNTGEN-POLAROID",
+          "boons": 5
+        },
+        {
+          "id": "65032181badc531267ce2018",
+          "number": 37,
+          "name": "UHR MIT GARROTTE",
+          "boons": 5
+        }
+      ]
+    }
+  ],
+  "source": {
+    "deck": "652d5d0d838075da23c463b3",
+    "card": "656e331b89231f88c30b93f6"
+  }
+}
