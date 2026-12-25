@@ -755,3 +755,34 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
  .inventory-table thead th:first-child{width:48px}
  .inventory-table thead th:last-child{width:65px}
 }
+
+/* Preserve the boundary between conditional and common text. */
+.scene-body .cta .conditional-panel{display:block;width:100%;margin:1.3em 0 1.65em;break-inside:avoid}
+.scene-body .conditional-panel>.conditional-heading{display:flex;flex-flow:row nowrap;justify-content:space-between;align-items:center;background:#231f20;gap:12px;padding:16px 20px;color:#fbf4ef}
+.scene-body .conditional-panel .conditional-heading .text-block{margin:0;min-width:0;font-size:clamp(20px,2.2vw,24px);line-height:1.14;text-align:left;color:inherit}
+.scene-body .conditional-panel .conditional-heading .inline-display{color:inherit;font-size:inherit}
+.scene-body .conditional-panel .conditional-heading .node-clan-icon{flex:0 0 auto}
+.scene-body .conditional-panel .conditional-heading .game-symbol{color:#bb8a43}
+.scene-body .conditional-panel>.conditional-body{padding:16px 20px 21px;display:block}
+.scene-body .conditional-panel>.node-dotted-box{--ink:#231f20;color:var(--ink);border:1px dotted #656568;background:#e6e7e8}
+.scene-body .conditional-panel>.node-flavor{--ink:#fbf4ef;color:var(--ink);background:#211f1a}
+.scene-body .conditional-panel .conditional-body :is(.text-block,.cta,.font-serif){color:var(--ink);margin:0}
+.scene-body .cta[data-source-border="dotted"]{border:1px dotted #96989c;padding:6px 9px}
+.scene-body .cta[data-source-border="solid"]{border:1px solid #85878a}
+.scene-body .cta[data-source-surface="none"][data-source-border="dotted"]{background:var(--book-note-bg);color:var(--ink)}
+.scene-body .check-note,.scene-body .check-modifier{padding:6px 9px;border:1px dotted #aaa;margin:6px 0;background:var(--book-note-bg)}
+.scene-body .check-modifier{border-style:dashed}
+.scene-body .check-benefit{background:var(--book-reward-bg);padding:6px 9px;margin-top:5px;--ink:#fff9ef;color:var(--ink)}
+.campaign-introduction .reader-shell>.scene-body:not(.campaign-intro-end){--book-sand:#f1eae0;--book-note-bg:#fbf4ef}
+.scene-body .cta.node-interlude-gain-x-boons[data-source-surface="gold"]{background:#bb8a43;color:#fff9ef;padding:17px 20px;margin:1em 0}
+.scene-body .cta.node-interlude-gain-x-boons[data-source-surface="gold"] .text-block{font-size:22px;line-height:1.2;margin:0;color:inherit;text-align:left}
+.scene-body .cta.node-interlude-you-can-now-get-new-items-from-alex-s-inventory[data-source-surface="black"]{padding:16px 20px;margin:1em 0;background:#231f20;--ink:#fbf4ef;color:var(--ink)}
+.scene-body .node-interlude-you-can-now-get-new-items-from-alex-s-inventory .text-block{color:#fbf4ef;margin:0}
+.scene-body .cta.node-storybook-intro-objective-box-toreador-flaw{background:#211f1a;padding:18px 14px;margin:20px 0;color:#fbf4ef}
+.scene-body .node-storybook-intro-objective-box-toreador-flaw>.node-container{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.scene-body .node-storybook-intro-objective-box-toreador-flaw .node-right{border-inline:1px solid #bb8a43;padding-inline:10px}
+.scene-body .node-storybook-intro-objective-box-toreador-flaw .node-flaw{border-left:2px solid #a72024;padding-left:10px}
+@media(max-width:640px){
+ .scene-body .node-storybook-intro-objective-box-toreador-flaw>.node-container{grid-template-columns:1fr}
+ .scene-body .node-storybook-intro-objective-box-toreador-flaw .node-right{border-inline:none;border-top:1px solid #bb8a43;padding:10px 0 0}
+}
