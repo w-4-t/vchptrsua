@@ -263,8 +263,8 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
 .scene-body .defeat-result .defeat-skull{
  display:block;width:100%;aspect-ratio:1;min-width:0;min-height:0;padding:0;border:0;
  background-color:#d14953;color:transparent;
- mask:url("upload/images/64ed011e17b7622c4d323360/Booklets/icons/Skull_Black.webp") center/contain no-repeat;
- -webkit-mask:url("upload/images/64ed011e17b7622c4d323360/Booklets/icons/Skull_Black.webp") center/contain no-repeat;
+ mask:url("assets/images/Booklets/icons/Skull_Black.webp") center/contain no-repeat;
+ -webkit-mask:url("assets/images/Booklets/icons/Skull_Black.webp") center/contain no-repeat;
 }
 /* A short terminal scene ends just above the fixed navigation. Long scenes
    retain natural document scrolling; the transition never overlays story text. */
@@ -272,7 +272,7 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
 .reader-shell.has-chapter-end>.scene-body:not(.chapter-end-panel){width:100%;flex:1 0 auto}
 .reader-shell>.chapter-end-panel{
  flex:none;position:relative;width:100%;max-width:none;margin:0;padding:32px 24px 34px;
- border-top:1px solid var(--book-gold-line);background:linear-gradient(#11111340,#11111340),url("upload/images/64ed011e17b7622c4d323360/Booklets/Background/Marble_Black_SinglePage.webp") center 42%/cover no-repeat;
+ border-top:1px solid var(--book-gold-line);background:linear-gradient(#11111340,#11111340),url("assets/images/Booklets/Background/Marble_Black_SinglePage.webp") center 42%/cover no-repeat;
  text-align:center;
 }
 .chapter-end-panel::before{
@@ -398,7 +398,7 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
 .campaign-introduction .campaign-intro-end .node-end-of-interlude .font-display{font-size:clamp(26px,3.1vw,39px);line-height:1.2;color:var(--book-gold);margin:0}
 .campaign-introduction .campaign-intro-end .node-end-of-interlude::after{
  content:"";display:block;width:min(340px,80%);height:24px;margin:17px auto 27px;
- background:url("upload/images/64ed011e17b7622c4d323360/Storybook/Graphic_Assets/Line_Ank_Storybook_Conclusion.webp") center/contain no-repeat;
+ background:url("assets/images/Storybook/Graphic_Assets/Line_Ank_Storybook_Conclusion.webp") center/contain no-repeat;
 }
 .campaign-introduction .campaign-intro-end .node-storybook-you-may-now-play .font-display{font-size:24px;line-height:1.22;color:var(--ink);margin:0}
 .campaign-introduction .campaign-next-chapter{cursor:pointer;padding:10px 0}
@@ -435,7 +435,7 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
 :is(.source-layout-cover,.source-layout-section,.source-layout-dialogue-divider) .scene-body .text-block.node-title::before{top:0}
 :is(.source-layout-cover,.source-layout-section,.source-layout-dialogue-divider) .scene-body .text-block.node-title::after{bottom:0}
 :is(.source-layout-cover,.source-layout-section,.source-layout-dialogue-divider,.source-layout-back) .reader-bottom{justify-content:center}
-.source-layout-back .node-ankh:not(:has(.back-ankh))::before{content:"";display:block;width:52px;height:100px;margin:0 auto 24px;background:var(--book-gold);mask:url("upload/images/64ed011e17b7622c4d323360/Booklets/icons/Ank_Line_Gold.webp") center/contain no-repeat}
+.source-layout-back .node-ankh:not(:has(.back-ankh))::before{content:"";display:block;width:52px;height:100px;margin:0 auto 24px;background:var(--book-gold);mask:url("assets/images/Booklets/icons/Ank_Line_Gold.webp") center/contain no-repeat}
 .source-layout-back .back-ankh{display:block;width:53px;height:auto;margin:0 auto 24px}
 /* Investigation and deduction first pages share the same original composition. */
 .source-layout-investigation-front .reader-shell>.scene-body{--reading-width:820px;width:100%;padding:clamp(20px,2.5vw,30px) 20px 40px}
@@ -445,7 +445,7 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
 .source-layout-investigation-front .node-title-container>.node-line-top{position:absolute;width:125px;height:1px;background:var(--book-gold-line);top:0;left:50%;transform:translateX(-50%)}
 .source-layout-investigation-front .node-line-top>.image{position:absolute;left:50%;top:0;transform:translate(-50%,-75%);width:11px;max-width:11px;margin:0;line-height:0}
 .source-layout-investigation-front .node-line-top img{width:11px;height:auto;max-height:11px;display:block}
-.source-layout-investigation-front .node-title-container::after{content:"";position:absolute;bottom:-6px;left:50%;width:125px;height:7px;transform:translateX(-50%);background:linear-gradient(var(--book-gold-line),var(--book-gold-line)) top/100% 1px no-repeat,url("upload/images/64ed011e17b7622c4d323360/Booklets/icons/Tip_Line_Gold.webp") center top/11px 7px no-repeat}
+.source-layout-investigation-front .node-title-container::after{content:"";position:absolute;bottom:-6px;left:50%;width:125px;height:7px;transform:translateX(-50%);background:linear-gradient(var(--book-gold-line),var(--book-gold-line)) top/100% 1px no-repeat,url("assets/images/Booklets/icons/Tip_Line_Gold.webp") center top/11px 7px no-repeat}
 .source-layout-investigation-front .node-title-container .text-block.node-title{font-family:var(--display);font-size:clamp(27px,3.1vw,var(--source-title-size,32px));font-weight:700;line-height:1.15;letter-spacing:.018em;text-align:center;margin:0;padding:0;color:var(--ink)}
 .source-layout-investigation-front .node-investigation-icon-container{width:60px;height:60px;position:relative;margin:0 auto;display:grid;place-items:center}
 .source-layout-investigation-front .node-investigation-icon-container>.image{position:absolute;inset:0;width:100%;height:100%;max-width:none;margin:0;display:grid;place-items:center;pointer-events:none}
@@ -480,7 +480,7 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
 .scene-body .game-symbol.bubble-mark{border-radius:50%;border-color:currentColor;font-size:1em}
 .scene-body .game-symbol.blood-drop-mark{width:1em;height:1.35em;min-width:0;min-height:0;border:0;padding:0;background:#d14953;clip-path:polygon(50% 0,90% 60%,100% 77%,83% 94%,50% 100%,17% 94%,0 77%,10% 60%)}
 .scene-body .game-symbol.unresolved-glyph{font-size:.9em;border:1px dashed var(--book-gold-line)}
-.scene-body .game-symbol.defeat-skull{color:transparent;border:0;width:100%;aspect-ratio:1;background:#d14953;mask:url("upload/images/64ed011e17b7622c4d323360/Booklets/icons/Skull_Black.webp") center/contain no-repeat}
+.scene-body .game-symbol.defeat-skull{color:transparent;border:0;width:100%;aspect-ratio:1;background:#d14953;mask:url("assets/images/Booklets/icons/Skull_Black.webp") center/contain no-repeat}
 .chapter-end-panel.terminal-loss{border-color:#d14953}
 .chapter-end-panel.terminal-loss::before{content:none}
 .chapter-end-panel.terminal-loss .node-endline{margin:-54px auto 16px;width:44px;line-height:0}
@@ -501,8 +501,8 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
 .scene-body .game-symbol.source-glyph[data-symbol-set="discipline"]{width:1.15em;height:1.15em;vertical-align:-.15em}
 .scene-body .game-symbol.source-glyph[data-symbol-set="chapter"][data-symbol-code="q"]{width:1em;height:1em;vertical-align:-.05em}
 /* Use original ornament artwork for the terminal transition. */
-.chapter-end-panel:not(.terminal-loss)::before{content:"";width:12px;height:12px;transform:translate(-50%,-70%);background:url("upload/images/64ed011e17b7622c4d323360/Booklets/icons/Ank_Line_Gold.webp") center/contain no-repeat}
-.chapter-end-panel.terminal-loss .node-end-of-chapter::after{height:6px;background:linear-gradient(#d14953,#d14953) center top/100% 1px no-repeat,url("upload/images/64ed011e17b7622c4d323360/Booklets/icons/Tip_Line_Red.webp") center top/9px 6px no-repeat}
+.chapter-end-panel:not(.terminal-loss)::before{content:"";width:12px;height:12px;transform:translate(-50%,-70%);background:url("assets/images/Booklets/icons/Ank_Line_Gold.webp") center/contain no-repeat}
+.chapter-end-panel.terminal-loss .node-end-of-chapter::after{height:6px;background:linear-gradient(#d14953,#d14953) center top/100% 1px no-repeat,url("assets/images/Booklets/icons/Tip_Line_Red.webp") center top/9px 6px no-repeat}
 
 /* Source row semantics and fixed-art slots, shared by every localized template. */
 .scene-body .authored-row{display:flex;flex-flow:row nowrap;align-items:center;gap:6px;min-width:0;max-width:100%}
@@ -603,7 +603,7 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
  height:11px;
  padding:0;
  transform:translate(-50%,-78%);
- background:transparent url("upload/images/64ed011e17b7622c4d323360/Booklets/icons/Ank_Line_Gold.webp") center/contain no-repeat;
+ background:transparent url("assets/images/Booklets/icons/Ank_Line_Gold.webp") center/contain no-repeat;
 }
 .source-layout-investigation-front .cta[data-source-surface="black"] {--book-dark:#231f20}
 .scene-body .cta[data-source-surface="black"] .linkblock:not(.tone-gold):has(.tone-gold) {

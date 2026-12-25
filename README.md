@@ -1,6 +1,6 @@
-# CHAPTERS Companion 0.1.24
+# CHAPTERS Companion 0.1.25
 
-Повна збірка для вебсервера або GitHub Pages. Редакція пакета r1 відновлює інструкцію та контрольні суми. Код і матеріали гри збігаються з 0.1.24.
+Повна збірка для вебсервера або GitHub Pages. Графіку перенесено до assets/images/. Після публікації повної збірки стару папку графіки попередньої версії можна прибрати.
 
 ## Встановлення
 
@@ -10,6 +10,6 @@
 
 ## Комплектність
 
-У корені мають бути .nojekyll, README.md, SHA256SUMS.txt, app.css, app.js, index.html, manifest.webmanifest, robots.txt і sw.js. Папки застосунку — assets, data, rules, setup та upload.
+У корені мають бути .nojekyll, README.md, SHA256SUMS.txt, app.css, app.js, index.html, manifest.webmanifest, robots.txt і sw.js. Папки застосунку — assets, data, rules, та setup.
 
 SHA256SUMS.txt містить контрольні суми всіх інших файлів. У Git Bash їх можна звірити командою `sha256sum -c SHA256SUMS.txt` у папці застосунку. Скрипти перевірки та звіти зберігаються окремо в архіві sources.
