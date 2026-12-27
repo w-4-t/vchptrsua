@@ -786,3 +786,20 @@ html[data-view="reader"] main{max-width:none;padding:0 var(--reader-gutter) calc
  .scene-body .node-storybook-intro-objective-box-toreador-flaw>.node-container{grid-template-columns:1fr}
  .scene-body .node-storybook-intro-objective-box-toreador-flaw .node-right{border-inline:none;border-top:1px solid #bb8a43;padding:10px 0 0}
 }
+.reader .inline-event{font:inherit;color:inherit;cursor:pointer;background:none;padding:0 .3em;border:0;text-decoration:underline;min-width:1.6em}
+.scene-body .node-chapter-16-table-blackbox .authored-row,
+.scene-body :is(.node-bullet-point-discipline-level-x,.node-bullet-point-item-card) .authored-row {
+ display:grid;grid-template-columns:2em minmax(0,1fr);align-items:center;gap:.5em;padding:.35em 0;
+}
+.scene-body .node-chapter-16-table-blackbox .authored-row + .authored-row{border-top:1px dotted #82765f}
+.scene-body .node-chapter-16-table-blackbox .authored-row>:first-child{text-align:center;color:#dfb570}
+.scene-body .node-chapter-16-table-blackbox .text-block{white-space:pre-line}
+.reader button.inline-event{color:#edc787}
+.scene-body .node-interlude-sub-section-fill-x>.node-content.authored-row,
+.scene-body .cta[class*="node-you-must-each-make-a-attribute"] :is(.node-module1,.node-module2,.node-module-1,.node-module-2).authored-row{display:block}
+.scene-body .cta[class*="node-you-must-each-make-a-attribute"] .node-difficulty-box.authored-row{display:grid;grid-template-columns: minmax(5.5em,1.8fr) repeat(4,minmax(0,1fr));gap:3px;padding:.4em 0;text-align:center}
+.scene-body .cta[class*="node-you-must-each-make-a-attribute"] .node-outcomes>div+div {border-top:1px dotted currentColor;margin-top:.5em;padding-top:.45em}
+.scene-body .node-interlude-if-you-choose-character-to-take-the-item-card .node-dotted-box{display:block}
+.scene-body .node-interlude-sub-section-fill-x .node-title-container {margin-bottom:.5em}
+.scene-body .node-interlude-last-chance-to-complet-side-quest .node-side-quests p{display:block;margin:.25em 0}
+.scene-body .node-interlude-you-can-proceed-to-section-mini .linkblock{color:#805116;text-decoration:underline}

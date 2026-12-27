@@ -15,14 +15,14 @@ const dname=d=>d.labels[state.lang]||d.name;
 const referenceMeta=id=>catalog.references?.find(ref=>ref.id===id);
 const referenceName=ref=>ref.labels?.[state.lang]||ref.labels?.en||ref.id;
 const progress=id=>state.progress[id]||(state.progress[id]={page:null,history:[],visited:[],complete:false});
-const RELEASE="0.1.27";
+const RELEASE="0.1.31";
 const sourceURL=path=>new URL(path,document.baseURI).href;
 function versioned(path){const u=new URL(path,document.baseURI);u.searchParams.set("v",RELEASE);return u.href;}
 const GLYPHS={"chapter:0":"assets/glyphs/chapter-30.png","chapter:1":"assets/glyphs/chapter-31.png","chapter:2":"assets/glyphs/chapter-32.png","chapter:3":"assets/glyphs/chapter-33.png","chapter:4":"assets/glyphs/chapter-34.png","chapter:b":"assets/glyphs/chapter-62.png","chapter:c":"assets/glyphs/chapter-63.png","chapter:d":"assets/glyphs/chapter-64.png","chapter:e":"assets/glyphs/chapter-65.png","chapter:l":"assets/glyphs/chapter-6c.png","chapter:m":"assets/glyphs/chapter-6d.png","chapter:n":"assets/glyphs/chapter-6e.png","chapter:q":"assets/glyphs/chapter-71.png","clan:g":"assets/glyphs/clan-67.png","discipline:a":"assets/glyphs/discipline-61.png","discipline:d":"assets/glyphs/discipline-64.png","discipline:n":"assets/glyphs/discipline-6e.png","discipline:s":"assets/glyphs/discipline-73.png"};
 async function json(url){const r=await fetch(versioned(url),{cache:"no-cache"});if(!r.ok)throw Error(`${r.status} ${url}`);return r.json();}
 async function getDeck(id,lang=state.lang){const key=lang+'/'+id;if(!cache.has(key))cache.set(key,await json('data/'+key+'.json'));return cache.get(key);}
 async function getReference(id,lang=state.lang){const key='references/'+lang+'/'+id;if(!cache.has(key))cache.set(key,await json('data/'+key+'.json'));return cache.get(key);}
-function chrome(){document.documentElement.lang=state.lang;document.documentElement.dataset.view=view;$('language').value=state.lang;$('rules').textContent=t('rules');$('foot').className='foot';$('foot').replaceChildren(el('div','',t('legal')),el('div','',`${t('version')} ${catalog?.version||'0.1.27'} · ${t('save')}`));const a=el('a','','Official CHAPTERS');a.href='https://app.vampirethemasqueradechapters.com/';a.target='_blank';a.rel='noopener noreferrer';$('foot').append(a);}
+function chrome(){document.documentElement.lang=state.lang;document.documentElement.dataset.view=view;$('language').value=state.lang;$('rules').textContent=t('rules');$('foot').className='foot';$('foot').replaceChildren(el('div','',t('legal')),el('div','',`${t('version')} ${catalog?.version||'0.1.31'} · ${t('save')}`));const a=el('a','','Official CHAPTERS');a.href='https://app.vampirethemasqueradechapters.com/';a.target='_blank';a.rel='noopener noreferrer';$('foot').append(a);}
 function setMain(node){$('main').replaceChildren(node);window.scrollTo(0,0);}
 function error(err){view='error';chrome();const n=el('div','error',t('bad')+' '+String(err.message||err));if(catalog)n.append(btn(t('home'),home,'quiet'));setMain(n);}
 function openDialog(title,body){const d=$('dialog');if(d.open)d.close();const head=el('div','dialog-title');head.append(el('h2','',title),btn(t('close'),()=>d.close(),'quiet'));d.replaceChildren(head,body);d.showModal();}
@@ -154,6 +154,7 @@ function composePage(c,profile){
 function renderSymbol(run,b){
  const code=run.s.trim(),set=run.symbolSet||'chapter',k=slug(b.name);
  const n=el('span','game-symbol');n.dataset.symbolSet=set;n.dataset.symbolCode=code;
+ if(set==='clan'&&code==='tb'){const pair=el('span','clan-pair');for(const s of code)pair.append(renderSymbol({...run,s},b));return pair;}
  const exact=presentation.glyphs?.[set+':'+code]||GLYPHS[set+':'+code];
  if(exact){
   n.classList.add('source-glyph');n.dataset.glyphPath=exact;n.style.setProperty('--glyph-image',`url("${versioned(exact)}")`);
@@ -187,6 +188,7 @@ function renderText(b){
   if(run.font==='symbol')child=renderSymbol(run,b);
   for(const [mark,tag] of [['b','strong'],['i','em'],['u','u']])if(run.m?.includes(mark)){const sp=el(tag);sp.append(child);child=sp;}
   if(run.tone||run.caps||run.font==='display'||run.weight){const sp=el('span',(run.tone?'tone-'+run.tone+' ':'')+(run.caps?'caps ':'')+(run.font==='display'?'inline-display ':'')+([300,400,500,600,700,800,900].includes(run.weight)?'weight-'+run.weight:''));sp.append(child);child=sp;}
+  if(run.target){const link=el('button','inline-event');link.type='button';bindTarget(link,run);link.append(child);child=link;}
   pn.append(child);
  }n.append(pn);}return n;
 }
@@ -266,7 +268,7 @@ function renderBlock(b){
   return n;
  }
  if(b.t==='image'){
-  if((b.path?.endsWith('/Special/Alex.webp')||/Booklet_(Investigation|Dialog)_Separator/.test(b.path))&&!assetIndex.has(b.path))return document.createDocumentFragment();
+  if((b.path?.endsWith('/Special/Alex.webp')||b.path?.endsWith('/Special/Interlude2_Key.webp')||/Booklet_(Investigation|Dialog)_Separator/.test(b.path))&&!assetIndex.has(b.path))return document.createDocumentFragment();
   const isIcon=/icon|portrait|token/i.test(b.name||'')||/\/icons\//i.test(b.path)||/(Success|Failure)_Black/i.test(b.path);
   const n=el('div','image'+nameClass(b)+(isIcon?' icon':'')+(/(Success|Failure)_Black/i.test(b.path)?' invert-icon':'')+(!assetIndex.has(b.path)?' missing':''));
   if(assetIndex.has(b.path)){const im=el('img');im.src=b.path;im.alt=b.alt||'';im.loading='lazy';im.addEventListener('error',()=>n.classList.add('missing'));n.append(im);}return n;
@@ -390,6 +392,6 @@ function board(){
  section(t('visit'),visited.map(c=>({id:c.id,label:navigationLabel(c)})),true);openDialog(t('board'),body);
 }
 function rules(){const n=el('div','rules-list');for(const [l,f] of [['ruUA','rulebook-uk.pdf'],['ruEN','rulebook-en.pdf']]){const a=el('a','',t(l));a.href='rules/'+f;a.target='_blank';a.rel='noopener';n.append(a);}n.append(el('p','muted',t('ruDE')));openDialog(t('rules'),n);}
-async function cacheOffline(){try{if(!('caches' in window))throw Error();const c=await caches.open('chapters-v0127');const paths=['./','index.html','app.js?v=0.1.27','app.css?v=0.1.27','manifest.webmanifest','assets/icon.svg','assets/microscope-fallback.svg','assets/icon-192.png','assets/icon-512.png','data/catalog.json','data/presentation.json?v=0.1.27','data/assets-present.json','data/assets-missing.json'];for(const d of catalog.decks)for(const lang of catalog.languages)paths.push(`data/${lang}/${d.id}.json`);for(const ref of catalog.references||[])for(const lang of catalog.languages)paths.push(`data/references/${lang}/${ref.id}.json`);paths.push(...assetIndex,...Object.values({...GLYPHS,...presentation.glyphs}).map(versioned));await c.addAll([...new Set(paths.map(x=>/\.json(?:\?|$)/.test(x)?versioned(x):x))].map(x=>new Request(x,{cache:'reload'})));alert(t('offlineDone'));}catch{alert(t('offlineErr'));}}
+async function cacheOffline(){try{if(!('caches' in window))throw Error();const c=await caches.open('chapters-v0131');const paths=['./','index.html','app.js?v=0.1.31','app.css?v=0.1.31','manifest.webmanifest','assets/icon.svg','assets/microscope-fallback.svg','assets/icon-192.png','assets/icon-512.png','data/catalog.json','data/presentation.json?v=0.1.31','data/assets-present.json','data/assets-missing.json'];for(const d of catalog.decks)for(const lang of catalog.languages)paths.push(`data/${lang}/${d.id}.json`);for(const ref of catalog.references||[])for(const lang of catalog.languages)paths.push(`data/references/${lang}/${ref.id}.json`);paths.push(...assetIndex,...Object.values({...GLYPHS,...presentation.glyphs}).map(versioned));await c.addAll([...new Set(paths.map(x=>/\.json(?:\?|$)/.test(x)?versioned(x):x))].map(x=>new Request(x,{cache:'reload'})));alert(t('offlineDone'));}catch{alert(t('offlineErr'));}}
 $('home').addEventListener('click',home);$('rules').addEventListener('click',rules);$('language').addEventListener('change',async e=>{state.lang=e.target.value;persist();if(view==='inventory'&&activeReference)await openReference(activeReference);else if(view==='reader'&&state.deck)await openDeck(state.deck,progress(state.deck).page);else await home();});
-(async()=>{try{catalog=await json('data/catalog.json');presentation=await json('data/presentation.json?v=0.1.27');assetIndex=new Set(await json('data/assets-present.json'));missingCount=(await json('data/assets-missing.json')).length;chrome();if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});if(state.deck&&dmeta(state.deck))await openDeck(state.deck);else await home();}catch(e){error(e);}})();
+(async()=>{try{catalog=await json('data/catalog.json');presentation=await json('data/presentation.json?v=0.1.31');assetIndex=new Set(await json('data/assets-present.json'));missingCount=(await json('data/assets-missing.json')).length;chrome();if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});if(state.deck&&dmeta(state.deck))await openDeck(state.deck);else await home();}catch(e){error(e);}})();
