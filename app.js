@@ -1,8 +1,8 @@
 const $=id=>document.getElementById(id);
 const dict={
- uk:{home:'Бібліотека',rules:'Правила',intro:'Вступ до кампанії',chapter:'Глави',prologues:'Прологи',library:'Обери сценарій',subtitle:'Настільна гра · супровідний застосунок',start:'Розпочати',resume:'Продовжити',back:'Назад',board:'Ігрове поле',jump:'Перейти до сторінки',next:'Далі',finish:'Завершити',finished:'Завершено',restart:'Почати заново',confirm:'Скинути прогрес цього сценарію?',close:'Закрити',choose:'Обрати',page:'Сторінка',event:'Події',dialogue:'Діалоги',investigation:'Розслідування',deduction:'Остаточний висновок',guess:'Припущення',map:'Схема поля',mapMissing:'Оригінальна схема ще не імпортована. Координати нижче — технічні дані експорту, не заміна схеми.',tokens:'Координати жетонів (з експорту)',missingAssets:'Тестова версія: частина ілюстрацій і схем ще відсутня.',manual:'Виконуйте перевірки та змінюйте ігрові показники у Tabletopia. У застосунку обирайте відповідний результат.',manualPage:'Перехід до сторінки відкриває сюжетний текст. Обирайте тільки номер, дозволений правилами поточної сцени.',resumeBoard:'Повернутися до поля',notFound:'Сторінка відсутня у цьому наборі.',offline:'Зберегти сценарії та ілюстрації офлайн',offlineDone:'Сценарії та ілюстрації збережено для роботи офлайн у цьому браузері.',offlineErr:'Не вдалося підготувати офлайн-кеш.',legal:'Неофіційний некомерційний застосунок для приватної ігрової групи. Права на гру, ілюстрації, оригінальні сценарії та світ Vampire: The Masquerade належать відповідним правовласникам FLYOS і Paradox Interactive. Не пов’язаний з ними.',ruUA:'Українська книга правил',ruEN:'English rulebook',ruDE:'Німецьку книгу правил ще не імпортовано.',save:'Прогрес зберігається у цьому браузері.',version:'Тестова версія',continueChapter:'До глави 1',prologue:'Пролог',chapterOne:'Глава 1',campaign:'Кампанія',missing:'Ресурс відсутній',loading:'Завантаження…',bad:'Не вдалося завантажити дані.',visit:'Відвідані сторінки',firstEvent:'Перейти до E.1',selectEvent:'Обрати початкові події котерії',openingEvents:'Початкові події',openingHint:'Прочитай початкову подію для кожного персонажа котерії.',read:'Читати',noLinks:'Дотримуйся ігрових інструкцій і повернися до поля.',card:'карток',references:'Довідники',returnToReading:'Назад до читання',returnToLibrary:'Назад до бібліотеки',inventoryItem:'Предмет',inventoryPrice:'Ціна, Boons',retry:'Повторити'},
- en:{home:'Library',rules:'Rules',intro:'Campaign introduction',chapter:'Chapters',prologues:'Prologues',library:'Choose a scenario',subtitle:'Board game · companion application',start:'Start',resume:'Continue',back:'Back',board:'Game board',jump:'Go to page',next:'Next',finish:'Finish',finished:'Completed',restart:'Restart',confirm:'Reset progress for this scenario?',close:'Close',choose:'Choose',page:'Page',event:'Events',dialogue:'Dialogues',investigation:'Investigations',deduction:'Final deduction',guess:'Guesses',map:'Board setup',mapMissing:'Original setup image has not been imported. Coordinates below are raw export data, not a replacement for the setup.',tokens:'Token coordinates (export)',missingAssets:'Preview: some artwork and setup images are still missing.',manual:'Resolve checks and adjust game statistics in Tabletopia. Select the applicable outcome here.',manualPage:'A page jump reveals story content. Open only the number authorized by your current instructions.',resumeBoard:'Resume playing',notFound:'This page is not available in this deck.',offline:'Cache scenarios and artwork for offline use',offlineDone:'Scenarios and artwork cached for offline use in this browser.',offlineErr:'Unable to prepare offline cache.',legal:'Unofficial noncommercial companion for a private play group. Game, artwork, original scenarios and Vampire: The Masquerade belong to their respective rightsholders, FLYOS and Paradox Interactive. Not affiliated with them.',ruUA:'Ukrainian rulebook',ruEN:'English rulebook',ruDE:'German rulebook not imported yet.',save:'Progress is saved in this browser.',version:'Preview',continueChapter:'Go to Chapter 1',prologue:'Prologue',chapterOne:'Chapter 1',campaign:'Campaign',missing:'Resource unavailable',loading:'Loading…',bad:'Could not load data.',visit:'Visited pages',firstEvent:'Go to E.1',selectEvent:'Choose opening events for your coterie',openingEvents:'Opening events',openingHint:'Read the opening event for each character in your coterie.',read:'Read',noLinks:'Follow the game instructions and return to the board.',card:'cards',references:'References',returnToReading:'Back to reading',returnToLibrary:'Back to library',inventoryItem:'Item',inventoryPrice:'Price, Boons',retry:'Retry'},
- de:{home:'Bibliothek',rules:'Regeln',intro:'Einführung in die Kampagne',chapter:'Kapitel',prologues:'Prologe',library:'Szenario auswählen',subtitle:'Brettspiel · Begleitanwendung',start:'Beginnen',resume:'Fortsetzen',back:'Zurück',board:'Spielfeld',jump:'Zu einer Seite',next:'Weiter',finish:'Abschließen',finished:'Abgeschlossen',restart:'Neu starten',confirm:'Fortschritt dieses Szenarios zurücksetzen?',close:'Schließen',choose:'Auswählen',page:'Seite',event:'Ereignisse',dialogue:'Dialoge',investigation:'Nachforschungen',deduction:'Abschließende Vermutung',guess:'Schlussfolgerungen',map:'Spielaufbau',mapMissing:'Der Original-Spielaufbau wurde noch nicht importiert. Die Koordinaten sind Rohdaten und ersetzen den Aufbauplan nicht.',tokens:'Markerkoordinaten (Export)',missingAssets:'Testversion: Einige Illustrationen und Aufbaupläne fehlen noch.',manual:'Führt Checks und Änderungen der Spielwerte in Tabletopia durch. Wählt hier das zutreffende Ergebnis.',manualPage:'Ein Seitensprung enthüllt den Handlungstext. Öffnet nur die Nummer, die eure aktuellen Anweisungen erlauben.',resumeBoard:'Weiterspielen',notFound:'Diese Seite ist in diesem Stapel nicht verfügbar.',offline:'Szenarien und Bilder offline speichern',offlineDone:'Szenarien und Bilder für die Offline-Nutzung in diesem Browser gespeichert.',offlineErr:'Offline-Speicherung fehlgeschlagen.',legal:'Inoffizielle, nicht kommerzielle Begleitanwendung für eine private Spielgruppe. Spiel, Bilder, Originalszenarien und Vampire: The Masquerade gehören den jeweiligen Rechteinhabern FLYOS und Paradox Interactive. Keine Verbindung zu diesen Unternehmen.',ruUA:'Ukrainisches Regelbuch',ruEN:'Englisches Regelbuch',ruDE:'Deutsches Regelbuch noch nicht importiert.',save:'Der Fortschritt wird in diesem Browser gespeichert.',version:'Testversion',continueChapter:'Zu Kapitel 1',prologue:'Prolog',chapterOne:'Kapitel 1',campaign:'Kampagne',missing:'Ressource fehlt',loading:'Lädt…',bad:'Daten konnten nicht geladen werden.',visit:'Besuchte Seiten',firstEvent:'Zu E.1',selectEvent:'Startereignisse für euren Klüngel auswählen',openingEvents:'Startereignisse',openingHint:'Lest das Startereignis für jeden Charakter in eurem Klüngel.',read:'Lesen',noLinks:'Befolgt die Spielanweisungen und kehrt zum Spielfeld zurück.',card:'Karten',references:'Nachschlagewerke',returnToReading:'Zurück zum Lesen',returnToLibrary:'Zurück zur Bibliothek',inventoryItem:'Gegenstand',inventoryPrice:'Preis, Gefallen',retry:'Erneut versuchen'}
+ uk:{contents:'Зміст',introduction:'Вступ',conclusion:'Завершення',pages:'Сторінки',cancel:'Скасувати',home:'Бібліотека',rules:'Правила',intro:'Вступ до кампанії',chapter:'Глави',prologues:'Прологи',library:'Обери сценарій',subtitle:'Настільна гра · супровідний застосунок',start:'Розпочати',resume:'Продовжити',back:'Назад',board:'Ігрове поле',jump:'Перейти до сторінки',next:'Далі',finish:'Завершити',finished:'Завершено',restart:'Почати заново',confirm:'Скинути прогрес цього сценарію?',close:'Закрити',choose:'Обрати',page:'Сторінка',event:'Події',dialogue:'Діалоги',investigation:'Розслідування',deduction:'Остаточний висновок',guess:'Припущення',map:'Схема поля',mapMissing:'Оригінальна схема ще не імпортована. Координати нижче — технічні дані експорту, не заміна схеми.',tokens:'Координати жетонів (з експорту)',missingAssets:'Тестова версія: частина ілюстрацій і схем ще відсутня.',manual:'Виконуйте перевірки та змінюйте ігрові показники у Tabletopia. У застосунку обирайте відповідний результат.',manualPage:'Перехід до сторінки відкриває сюжетний текст. Обирайте тільки номер, дозволений правилами поточної сцени.',resumeBoard:'Повернутися до поля',notFound:'Сторінка відсутня у цьому наборі.',offline:'Зберегти сценарії та ілюстрації офлайн',offlineDone:'Сценарії та ілюстрації збережено для роботи офлайн у цьому браузері.',offlineErr:'Не вдалося підготувати офлайн-кеш.',legal:'Неофіційний некомерційний застосунок для приватної ігрової групи. Права на гру, ілюстрації, оригінальні сценарії та світ Vampire: The Masquerade належать відповідним правовласникам FLYOS і Paradox Interactive. Не пов’язаний з ними.',ruUA:'Українська книга правил',ruEN:'English rulebook',ruDE:'Німецьку книгу правил ще не імпортовано.',save:'Прогрес зберігається у цьому браузері.',version:'Тестова версія',continueChapter:'До глави 1',prologue:'Пролог',chapterOne:'Глава 1',campaign:'Кампанія',missing:'Ресурс відсутній',loading:'Завантаження…',bad:'Не вдалося завантажити дані.',visit:'Відвідані сторінки',firstEvent:'Перейти до E.1',selectEvent:'Обрати початкові події котерії',openingEvents:'Початкові події',openingHint:'Прочитай початкову подію для кожного персонажа котерії.',read:'Читати',noLinks:'Дотримуйся ігрових інструкцій і повернися до поля.',card:'карток',references:'Довідники',returnToReading:'Назад до читання',returnToLibrary:'Назад до бібліотеки',inventoryItem:'Предмет',inventoryPrice:'Ціна, Boons',retry:'Повторити'},
+ en:{contents:'Table of contents',introduction:'Introduction',conclusion:'Conclusion',pages:'Pages',cancel:'Cancel',home:'Library',rules:'Rules',intro:'Campaign introduction',chapter:'Chapters',prologues:'Prologues',library:'Choose a scenario',subtitle:'Board game · companion application',start:'Start',resume:'Continue',back:'Back',board:'Game board',jump:'Go to page',next:'Next',finish:'Finish',finished:'Completed',restart:'Restart',confirm:'Reset progress for this scenario?',close:'Close',choose:'Choose',page:'Page',event:'Events',dialogue:'Dialogues',investigation:'Investigations',deduction:'Final deduction',guess:'Guesses',map:'Board setup',mapMissing:'Original setup image has not been imported. Coordinates below are raw export data, not a replacement for the setup.',tokens:'Token coordinates (export)',missingAssets:'Preview: some artwork and setup images are still missing.',manual:'Resolve checks and adjust game statistics in Tabletopia. Select the applicable outcome here.',manualPage:'A page jump reveals story content. Open only the number authorized by your current instructions.',resumeBoard:'Resume playing',notFound:'This page is not available in this deck.',offline:'Cache scenarios and artwork for offline use',offlineDone:'Scenarios and artwork cached for offline use in this browser.',offlineErr:'Unable to prepare offline cache.',legal:'Unofficial noncommercial companion for a private play group. Game, artwork, original scenarios and Vampire: The Masquerade belong to their respective rightsholders, FLYOS and Paradox Interactive. Not affiliated with them.',ruUA:'Ukrainian rulebook',ruEN:'English rulebook',ruDE:'German rulebook not imported yet.',save:'Progress is saved in this browser.',version:'Preview',continueChapter:'Go to Chapter 1',prologue:'Prologue',chapterOne:'Chapter 1',campaign:'Campaign',missing:'Resource unavailable',loading:'Loading…',bad:'Could not load data.',visit:'Visited pages',firstEvent:'Go to E.1',selectEvent:'Choose opening events for your coterie',openingEvents:'Opening events',openingHint:'Read the opening event for each character in your coterie.',read:'Read',noLinks:'Follow the game instructions and return to the board.',card:'cards',references:'References',returnToReading:'Back to reading',returnToLibrary:'Back to library',inventoryItem:'Item',inventoryPrice:'Price, Boons',retry:'Retry'},
+ de:{contents:'Inhaltsverzeichnis',introduction:'Einleitung',conclusion:'Schluss',pages:'Seiten',cancel:'Abbrechen',home:'Bibliothek',rules:'Regeln',intro:'Einführung in die Kampagne',chapter:'Kapitel',prologues:'Prologe',library:'Szenario auswählen',subtitle:'Brettspiel · Begleitanwendung',start:'Beginnen',resume:'Fortsetzen',back:'Zurück',board:'Spielfeld',jump:'Zu einer Seite',next:'Weiter',finish:'Abschließen',finished:'Abgeschlossen',restart:'Neu starten',confirm:'Fortschritt dieses Szenarios zurücksetzen?',close:'Schließen',choose:'Auswählen',page:'Seite',event:'Ereignisse',dialogue:'Dialoge',investigation:'Nachforschungen',deduction:'Abschließende Vermutung',guess:'Schlussfolgerungen',map:'Spielaufbau',mapMissing:'Der Original-Spielaufbau wurde noch nicht importiert. Die Koordinaten sind Rohdaten und ersetzen den Aufbauplan nicht.',tokens:'Markerkoordinaten (Export)',missingAssets:'Testversion: Einige Illustrationen und Aufbaupläne fehlen noch.',manual:'Führt Checks und Änderungen der Spielwerte in Tabletopia durch. Wählt hier das zutreffende Ergebnis.',manualPage:'Ein Seitensprung enthüllt den Handlungstext. Öffnet nur die Nummer, die eure aktuellen Anweisungen erlauben.',resumeBoard:'Weiterspielen',notFound:'Diese Seite ist in diesem Stapel nicht verfügbar.',offline:'Szenarien und Bilder offline speichern',offlineDone:'Szenarien und Bilder für die Offline-Nutzung in diesem Browser gespeichert.',offlineErr:'Offline-Speicherung fehlgeschlagen.',legal:'Inoffizielle, nicht kommerzielle Begleitanwendung für eine private Spielgruppe. Spiel, Bilder, Originalszenarien und Vampire: The Masquerade gehören den jeweiligen Rechteinhabern FLYOS und Paradox Interactive. Keine Verbindung zu diesen Unternehmen.',ruUA:'Ukrainisches Regelbuch',ruEN:'Englisches Regelbuch',ruDE:'Deutsches Regelbuch noch nicht importiert.',save:'Der Fortschritt wird in diesem Browser gespeichert.',version:'Testversion',continueChapter:'Zu Kapitel 1',prologue:'Prolog',chapterOne:'Kapitel 1',campaign:'Kampagne',missing:'Ressource fehlt',loading:'Lädt…',bad:'Daten konnten nicht geladen werden.',visit:'Besuchte Seiten',firstEvent:'Zu E.1',selectEvent:'Startereignisse für euren Klüngel auswählen',openingEvents:'Startereignisse',openingHint:'Lest das Startereignis für jeden Charakter in eurem Klüngel.',read:'Lesen',noLinks:'Befolgt die Spielanweisungen und kehrt zum Spielfeld zurück.',card:'Karten',references:'Nachschlagewerke',returnToReading:'Zurück zum Lesen',returnToLibrary:'Zurück zur Bibliothek',inventoryItem:'Gegenstand',inventoryPrice:'Preis, Gefallen',retry:'Erneut versuchen'}
 };
 const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n;};
 const btn=(txt,fn,cls='')=>{const n=el('button',cls,txt);n.type='button';n.addEventListener('click',fn);return n;};
@@ -14,18 +14,35 @@ const dmeta=id=>catalog.decks.find(d=>d.id===id);
 const dname=d=>d.labels[state.lang]||d.name;
 const referenceMeta=id=>catalog.references?.find(ref=>ref.id===id);
 const referenceName=ref=>ref.labels?.[state.lang]||ref.labels?.en||ref.id;
+let libraryScroll=0;
 const progress=id=>state.progress[id]||(state.progress[id]={page:null,history:[],visited:[],complete:false});
-const RELEASE="0.1.33";
+const RELEASE="0.1.34";
 const sourceURL=path=>new URL(path,document.baseURI).href;
 function versioned(path){const u=new URL(path,document.baseURI);u.searchParams.set("v",RELEASE);return u.href;}
 const GLYPHS={"chapter:0":"assets/glyphs/chapter-30.png","chapter:1":"assets/glyphs/chapter-31.png","chapter:2":"assets/glyphs/chapter-32.png","chapter:3":"assets/glyphs/chapter-33.png","chapter:4":"assets/glyphs/chapter-34.png","chapter:b":"assets/glyphs/chapter-62.png","chapter:c":"assets/glyphs/chapter-63.png","chapter:d":"assets/glyphs/chapter-64.png","chapter:e":"assets/glyphs/chapter-65.png","chapter:l":"assets/glyphs/chapter-6c.png","chapter:m":"assets/glyphs/chapter-6d.png","chapter:n":"assets/glyphs/chapter-6e.png","chapter:q":"assets/glyphs/chapter-71.png","clan:g":"assets/glyphs/clan-67.png","discipline:a":"assets/glyphs/discipline-61.png","discipline:d":"assets/glyphs/discipline-64.png","discipline:n":"assets/glyphs/discipline-6e.png","discipline:s":"assets/glyphs/discipline-73.png"};
 async function json(url){const r=await fetch(versioned(url),{cache:"no-cache"});if(!r.ok)throw Error(`${r.status} ${url}`);return r.json();}
 async function getDeck(id,lang=state.lang){const key=lang+'/'+id;if(!cache.has(key))cache.set(key,await json('data/'+key+'.json'));return cache.get(key);}
 async function getReference(id,lang=state.lang){const key='references/'+lang+'/'+id;if(!cache.has(key))cache.set(key,await json('data/'+key+'.json'));return cache.get(key);}
-function chrome(){document.documentElement.lang=state.lang;document.documentElement.dataset.view=view;$('language').value=state.lang;$('rules').textContent=t('rules');$('foot').className='foot';$('foot').replaceChildren(el('div','',t('legal')),el('div','',`${t('version')} ${catalog?.version||'0.1.33'} · ${t('save')}`));const a=el('a','','Official CHAPTERS');a.href='https://app.vampirethemasqueradechapters.com/';a.target='_blank';a.rel='noopener noreferrer';$('foot').append(a);}
+function chrome(){document.documentElement.lang=state.lang;document.documentElement.dataset.view=view;$('language').value=state.lang;$('rules').textContent=t('rules');$('foot').className='foot';$('foot').replaceChildren(el('div','',t('legal')),el('div','',`${t('version')} ${catalog?.version||'0.1.34'} · ${t('save')}`));const a=el('a','','Official CHAPTERS');a.href='https://app.vampirethemasqueradechapters.com/';a.target='_blank';a.rel='noopener noreferrer';$('foot').append(a);}
 function setMain(node){$('main').replaceChildren(node);window.scrollTo(0,0);}
 function error(err){view='error';chrome();const n=el('div','error',t('bad')+' '+String(err.message||err));if(catalog)n.append(btn(t('home'),home,'quiet'));setMain(n);}
-function openDialog(title,body){const d=$('dialog');if(d.open)d.close();const head=el('div','dialog-title');head.append(el('h2','',title),btn(t('close'),()=>d.close(),'quiet'));d.replaceChildren(head,body);d.showModal();}
+const dialog=$('dialog');
+let outside=false;
+function onBackdrop(e){
+ const r=dialog.getBoundingClientRect();
+ return e.target===dialog&&(e.clientX<r.left||e.clientX>=r.right||e.clientY<r.top||e.clientY>=r.bottom);
+}
+dialog.addEventListener('pointerdown',e=>{outside=onBackdrop(e);});
+dialog.addEventListener('click',e=>{if(outside&&onBackdrop(e))dialog.close();outside=false;});
+function openDialog(title,body){
+ const head=el('div','dialog-title'),h=el('h2','',title);
+ h.id='dialog-heading';dialog.setAttribute('aria-labelledby',h.id);
+ const close=iconButton('×',t('close'),()=>dialog.close(),'dialog-close');
+ head.append(h,close);body.classList.add('dialog-scroll');
+ dialog.replaceChildren(head,body);outside=false;
+ if(!dialog.open)dialog.showModal();
+ close.focus({preventScroll:true});
+}
 function referenceButtons(){
  const actions=el('div','actions reference-actions');
  for(const ref of catalog.references||[]){const b=btn(referenceName(ref),()=>openReference(ref.id),'quiet');b.dataset.reference=ref.id;actions.append(b);}
@@ -108,17 +125,28 @@ function openingEventList(){
 function chooseOpeningEvents(){openDialog(t('openingEvents'),openingEventList());}
 function flattenBlocks(blocks,fn){for(const b of blocks){fn(b);if(b.children)flattenBlocks(b.children,fn);}}
 function firstImage(c){let p=null;flattenBlocks(c?.blocks||[],b=>{if(!p&&b.t==='image')p=b.path;});return p;}
-async function home(){const ticket=++requestSerial;view='home';activeReference=null;referenceOrigin=null;current=null;state.deck=null;persist();chrome();const root=el('div');const heading=el('div','intro-row'),h=el('div');h.append(el('div','eyebrow',t('subtitle')),el('h1','',t('library')),el('p','muted',t('manual')));heading.append(h);const offline=btn(t('offline'),cacheOffline,'quiet');heading.append(offline);root.append(heading);if(missingCount)root.append(el('div','banner',`${t('missingAssets')} (${missingCount})`));if(catalog.references?.length){const refs=el('section','reference-access');refs.append(el('h2','',t('references')),referenceButtons());root.append(refs);}root.append(el('h2','',t('prologues')));const grid=el('div','deck-grid');root.append(grid);const campaign=el('div','campaign-grid');root.append(el('h2','',t('campaign')),campaign);setMain(root);
- for(const d of catalog.decks){if(ticket!==requestSerial)return;const p=progress(d.id);const isPro=d.kind==='prologue';const b=btn('',()=>openDeck(d.id),isPro?'deck':'campaign-card');if(isPro){const im=el('div','deck-image',d.name.slice(0,2).toUpperCase());b.append(im);getDeck(d.id).then(data=>{if(ticket!==requestSerial)return;const path=firstImage(data.cards.find(c=>c.kind==='cover'));if(path&&assetIndex.has(path)){const image=el('img');image.src=path;image.alt='';im.replaceChildren(image);}}).catch(()=>{});const c=el('div','deck-content');c.append(el('strong','deck-name',dname(d)),el('small','',`${d.count} ${t('card')}`),el('span','deck-action',p.complete?t('finished'):p.page?t('resume'):t('start')));b.append(c);grid.append(b);}else{const group=el('div');group.append(el('div','eyebrow',dname(d)),el('strong','',d.titles?.[state.lang]||d.titles?.en||dname(d)));b.append(group,el('small','',p.complete?t('finished'):p.page?t('resume'):t('start')));campaign.append(b);}}
+async function home(){const ticket=++requestSerial;view='home';activeReference=null;referenceOrigin=null;current=null;state.deck=null;persist();chrome();const root=el('div');const heading=el('div','intro-row'),h=el('div');h.append(el('div','eyebrow',t('subtitle')),el('h1','',t('library')),el('p','muted',t('manual')));heading.append(h);const offline=btn(t('offline'),cacheOffline,'quiet');heading.append(offline);root.append(heading);if(missingCount)root.append(el('div','banner',`${t('missingAssets')} (${missingCount})`));if(catalog.references?.length){const refs=el('section','reference-access');refs.append(el('h2','',t('references')),referenceButtons());root.append(refs);}root.append(el('h2','',t('prologues')));const grid=el('div','scenario-list');root.append(grid);const campaign=el('div','scenario-list');root.append(el('h2','',t('campaign')),campaign);setMain(root);
+ for(const d of catalog.decks){
+  const p=progress(d.id),isPro=d.kind==='prologue';
+  const status=!p.page||p.page===d.start?'start':p.complete?'finished':'resume';
+  const row=btn('',()=>{libraryScroll=window.scrollY;openDeck(d.id);},'scenario '+(isPro?'deck':'campaign-card'));
+  row.dataset.status=status;row.dataset.deck=d.id;
+  const title=d.titles?.[state.lang]||d.titles?.en;
+  row.append(el('span','scenario-name',dname(d)),el('strong','',title===dname(d)?'':title),el('small','',t(status)));
+  (isPro?grid:campaign).append(row);
+ }
+ window.scrollTo(0,libraryScroll);
 }
 async function openDeck(id,requested){const ticket=++requestSerial;const meta=dmeta(id);if(!meta)return home();view='reader';state.deck=id;persist();chrome();$('main').replaceChildren(el('div','loading',t('loading')));try{const data=await getDeck(id);if(ticket!==requestSerial)return;current=data;const p=progress(id);let page=requested||p.page||meta.start;if(!data.cards.some(c=>c.id===page))page=meta.start;p.page=page;if(!p.visited.includes(page))p.visited.push(page);persist();renderReader();}catch(e){if(ticket===requestSerial)error(e);}}
 function goto(id){if(!current?.cards.some(c=>c.id===id)){openDialog(t('missing'),el('p','',t('notFound')));return;}const p=progress(current.id);if(p.page!==id){if(p.page)p.history.push(p.page);p.forward=[];p.page=id;if(!p.visited.includes(id))p.visited.push(id);persist();}if($('dialog').open)$('dialog').close();renderReader();}
 function goBack(){const p=progress(current.id);if(!p.history.length)return;const id=p.history.pop();(p.forward??=[]).push(p.page);p.page=id;persist();renderReader();}
 function goForward(){const p=progress(current.id);if(!p.forward?.length)return;p.history.push(p.page);p.page=p.forward.pop();persist();renderReader();}
-function restart(){if(!confirm(t('confirm')))return;const id=current.id;state.progress[id]={page:null,history:[],visited:[],complete:false};persist();openDeck(id);}
+function restart(){const actions=el('div','actions');
+ actions.append(btn(t('cancel'),()=>dialog.close(),'quiet'),btn(t('restart'),()=>{dialog.close();const id=current.id;state.progress[id]={page:null,history:[],visited:[],complete:false};persist();openDeck(id);},'primary'));openDialog(t('confirm'),actions);}
 // Template names and typography are derived from the source display definitions.
 const slug=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const nameClass=b=>b.name?' node-'+slug(b.name):'';
+
 function bindTarget(n,b){n.dataset.target=b.target;n.addEventListener('click',()=>goto(b.target));}
 // Semantic image and symbol rendering uses the original template node names.
 const backgroundName=b=>['background-image','backgroundimage','chapterendbackground','chapter-end-background'].includes(slug(b.name));
@@ -285,6 +313,7 @@ function iconButton(symbol,label,fn,cls=''){
 function renderReader(){
  if(!current)return;view='reader';chrome();
  const d=dmeta(current.id),p=progress(current.id),c=current.cards.find(x=>x.id===p.page);if(!c)return error(Error(t('notFound')));
+ if(p.page===d.start&&p.complete){p.complete=false;persist();}
  const profile=sourceProfile(c),isCampaignIntro=profile.mode==='interlude';
  const root=el('section','reader reader-'+slug(c.kind)+' source-layout-'+profile.mode+(isCampaignIntro?' campaign-introduction':''));root.dataset.template=c.template||'';
  const shell=el('article','reader-shell');const body=el('div','scene-body');
@@ -355,29 +384,61 @@ function renderReader(){
  const nav=el('nav','reader-nav'),inner=el('div','reader-nav-inner'),title=el('div','reader-nav-title');
  const cover=current.cards.find(x=>x.id===d.cover);const character=d.kind==='prologue'?cover?.title?.replace(/\/--\//g,' ').replace(/\s+/g,' ').trim():dname(d);
  title.title=character||dname(d);
- title.append(el('small','',d.kind==='prologue'?t('prologue')+' '+dname(d):t('campaign')),el('strong','',character||dname(d)));
+ title.append(el('small','',d.kind==='prologue'?t('prologue')+' '+dname(d):dname(d)),el('strong','',d.titles?.[state.lang]||character||dname(d)));
  const controls=el('div','reader-nav-controls');
  const back=iconButton('←',t('back'),goBack,'nav-icon');back.disabled=!p.history.length;
  const forward=iconButton('→',t('next'),()=>{if(p.forward?.length)goForward();else if(c.kind==='interlude'&&current.cards.indexOf(c)<current.cards.length-1)goto(current.cards[current.cards.indexOf(c)+1].id);},'nav-icon');forward.disabled=next.disabled;
- controls.append(back,forward,iconButton('☷',t('board'),board,'nav-icon'),iconButton('⌂',t('home'),home,'nav-icon'));
+ controls.append(back,forward,iconButton('☷',t('contents'),board,'nav-icon'),iconButton('⌂',t('home'),home,'nav-icon'));
  const select=el('select','reader-language');select.setAttribute('aria-label','Language');for(const [v,label] of [['uk','UA'],['en','EN'],['de','DE']]){const o=el('option','',label);o.value=v;select.append(o);}select.value=state.lang;select.addEventListener('change',async e=>{state.lang=e.target.value;persist();await openDeck(state.deck,progress(state.deck).page);});
  controls.append(select);inner.append(title,controls);nav.append(inner);root.append(nav);setMain(root);document.title='CHAPTERS · '+dname(d);
 }
 function board(){
- const body=el('div','board-menu'),p=progress(current.id);body.append(el('p','muted',t('manualPage')));
- const section=(title,items,named=false)=>{
-  if(!items.length)return;const n=el('section'),a=el('div','actions'+(named?' named-pages':''));
-  n.append(el('h3','',title));for(const i of items)a.append(btn(i.label,()=>goto(i.id),'quiet'));n.append(a);body.append(n);
- };
- if(catalog.references?.length)body.append(referenceButtons());
- const d=dmeta(current.id);section(t('intro'),[{id:d.start,label:t('read')}]);
- if(openingCards().length){const n=el('section');n.append(el('h3','',t('openingEvents')),openingEventList());body.append(n);}
- for(const kind of ['dialogueCover','investigationCover','deductionCover']){
-  const gs=current.groups.filter(g=>g.kind===kind);
-  const items=gs.map((g,i)=>({id:g.entry,label:kind==='dialogueCover'?`${g.number||i+1}. ${menuText(g.name)}`:kind==='investigationCover'?`#${g.number||i+1} — ${menuText(g.name)}`:t('deduction')}));
-  section(t({dialogueCover:'dialogue',investigationCover:'investigation',deductionCover:'deduction'}[kind]),items);
+ const body=el('div','board-menu'),p=progress(current.id),cards=current.cards;
+ function link(id,label,cls='toc-link'){
+  const b=btn(label,()=>goto(id),cls);b.dataset.page=id;
+  if(id===p.page)b.setAttribute('aria-current','page');
+  return b;
  }
- section(t('event'),current.cards.filter(c=>c.kind==='event'&&!openingEvent(c)).map(c=>({id:c.id,label:navigationLabel(c)})));
+ function section(parent,title,count){
+  const box=el('details','toc-section'),head=el('summary','',title);
+  head.append(el('span','',count));box.append(head);parent.append(box);return box;
+ }
+ function pages(parent,list,named=false){
+  const grid=el('div',named?'toc-named':'toc-pages');
+  for(const c of list){
+   const b=link(c.id,named?navigationLabel(c):labelFor(c));
+   b.title=navigationLabel(c);grid.append(b);
+  }
+  parent.append(grid);
+ }
+ const d=dmeta(current.id),top=el('div','toc-top');
+ const end=cards.find(c=>c.kind==='conclusion');
+ top.append(link(d.start,t('introduction'),'toc-main'));
+ if(end)top.append(link(end.id,t('conclusion'),'toc-main'));
+ body.append(top);
+ const opening=openingCards();
+ if(opening.length)pages(section(body,t('openingEvents'),opening.length),opening,true);
+ const types={dialogueCover:'dialogue',investigationCover:'investigation',deductionCover:'deduction'};
+ for(const [kind,key] of Object.entries(types)){
+  const groups=current.groups.filter(g=>g.kind===kind);
+  const direct=cards.filter(c=>c.kind===key&&!groups.some(g=>g.id===c.group));
+  if(!groups.length&&!direct.length)continue;
+  const box=section(body,t(key),groups.length+direct.length);
+  if(direct.length)pages(box,direct);
+  for(const [i,g] of groups.entries()){
+   const list=cards.filter(c=>c.group===g.id&&!c.kind.endsWith('Cover'));
+   const name=menuText(g.name)||t(key),row=el('div','toc-group');
+   row.append(link(g.entry,(g.number||i+1)+'. '+name));
+   if(list.length)pages(section(row,t('pages'),list.length),list);
+   box.append(row);
+  }
+ }
+ for(const [kind,key] of [['event','event'],['interlude','pages']]){
+  const list=cards.filter(c=>c.kind===kind&&!openingEvent(c));
+  if(list.length)pages(section(body,t(key),list.length),list);
+ }
+ const visited=p.visited.map(id=>cards.find(c=>c.id===id)).filter(Boolean);
+ if(visited.length)pages(section(body,t('visit'),visited.length),visited,true);
  const form=el('section','page-form');form.append(el('h3','',t('jump')));
  const select=el('select');select.setAttribute('aria-label',t('jump'));
  const blank=el('option','',t('choose'));blank.value='';select.append(blank);
@@ -387,11 +448,14 @@ function board(){
  }
  const jump=btn(t('read'),()=>{if(select.value)goto(select.value);},'primary');jump.disabled=true;
  select.addEventListener('change',()=>jump.disabled=!select.value);form.append(select,jump);body.append(form);
- const secondary=el('div','actions');secondary.append(btn(t('rules'),rules,'quiet'),btn(t('restart'),()=>{$('dialog').close();restart();},'quiet'));body.append(secondary);
- const visited=p.visited.map(id=>current.cards.find(c=>c.id===id)).filter(Boolean);
- section(t('visit'),visited.map(c=>({id:c.id,label:navigationLabel(c)})),true);openDialog(t('board'),body);
+ if(select.options.length===1)form.remove();
+ const secondary=el('div','actions');
+ secondary.append(btn(t('rules'),rules,'quiet'),btn(t('restart'),restart,'quiet'));
+ body.append(secondary);
+ if(catalog.references?.length)body.append(referenceButtons());
+ openDialog(t('contents'),body);
 }
 function rules(){const n=el('div','rules-list');for(const [l,f] of [['ruUA','rulebook-uk.pdf'],['ruEN','rulebook-en.pdf']]){const a=el('a','',t(l));a.href='rules/'+f;a.target='_blank';a.rel='noopener';n.append(a);}n.append(el('p','muted',t('ruDE')));openDialog(t('rules'),n);}
-async function cacheOffline(){try{if(!('caches' in window))throw Error();const c=await caches.open('chapters-v0133');const paths=['./','index.html','app.js?v=0.1.33','app.css?v=0.1.33','manifest.webmanifest','assets/icon.svg','assets/microscope-fallback.svg','assets/icon-192.png','assets/icon-512.png','data/catalog.json','data/presentation.json?v=0.1.33','data/assets-present.json','data/assets-missing.json'];for(const d of catalog.decks)for(const lang of catalog.languages)paths.push(`data/${lang}/${d.id}.json`);for(const ref of catalog.references||[])for(const lang of catalog.languages)paths.push(`data/references/${lang}/${ref.id}.json`);paths.push(...assetIndex,...Object.values({...GLYPHS,...presentation.glyphs}).map(versioned));await c.addAll([...new Set(paths.map(x=>/\.json(?:\?|$)/.test(x)?versioned(x):x))].map(x=>new Request(x,{cache:'reload'})));alert(t('offlineDone'));}catch{alert(t('offlineErr'));}}
+async function cacheOffline(){try{if(!('caches' in window))throw Error();const c=await caches.open('chapters-v0134');const paths=['./','index.html','app.js?v=0.1.34','app.css?v=0.1.34','manifest.webmanifest','assets/icon.svg','assets/microscope-fallback.svg','assets/icon-192.png','assets/icon-512.png','data/catalog.json','data/presentation.json?v=0.1.34','data/assets-present.json','data/assets-missing.json'];for(const d of catalog.decks)for(const lang of catalog.languages)paths.push(`data/${lang}/${d.id}.json`);for(const ref of catalog.references||[])for(const lang of catalog.languages)paths.push(`data/references/${lang}/${ref.id}.json`);paths.push(...assetIndex,...Object.values({...GLYPHS,...presentation.glyphs}).map(versioned));await c.addAll([...new Set(paths.map(x=>/\.json(?:\?|$)/.test(x)?versioned(x):x))].map(x=>new Request(x,{cache:'reload'})));alert(t('offlineDone'));}catch{alert(t('offlineErr'));}}
 $('home').addEventListener('click',home);$('rules').addEventListener('click',rules);$('language').addEventListener('change',async e=>{state.lang=e.target.value;persist();if(view==='inventory'&&activeReference)await openReference(activeReference);else if(view==='reader'&&state.deck)await openDeck(state.deck,progress(state.deck).page);else await home();});
-(async()=>{try{catalog=await json('data/catalog.json');presentation=await json('data/presentation.json?v=0.1.33');assetIndex=new Set(await json('data/assets-present.json'));missingCount=(await json('data/assets-missing.json')).length;chrome();if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});if(state.deck&&dmeta(state.deck))await openDeck(state.deck);else await home();}catch(e){error(e);}})();
+(async()=>{try{catalog=await json('data/catalog.json');presentation=await json('data/presentation.json?v=0.1.34');assetIndex=new Set(await json('data/assets-present.json'));missingCount=(await json('data/assets-missing.json')).length;chrome();if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});if(state.deck&&dmeta(state.deck))await openDeck(state.deck);else await home();}catch(e){error(e);}})();
